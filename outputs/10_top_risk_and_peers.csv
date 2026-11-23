@@ -1,0 +1,16 @@
+risk_rank,name,city,state,size_tier,assets_mm,cash_pct,securities_pct,loan_to_deposit_pct,equity_pct,deposits_vs_2022_peak_pct,nim_change_pts,risk_score,rank_in_state_tier,peers_in_state_tier
+1,Devon Bank,Chicago,IL,2. $250M-$1B,419.0,1.8,43.6,73.8,6.0,-32.9,0.31,0.811,1,117
+2,DMB Community Bank,Madison,WI,2. $250M-$1B,835.0,0.5,16.1,112.4,10.6,-18.5,-1.29,0.785,1,79
+3,Sterling State Bank,Austin,MN,2. $250M-$1B,462.0,3.2,27.2,84.8,6.9,-10.9,0.14,0.778,1,79
+4,Neighborhood National Bank,Mora,MN,2. $250M-$1B,312.0,1.5,31.5,76.4,7.6,-11.6,0.36,0.77,2,79
+5,Prospect Bank,Paris,IL,2. $250M-$1B,716.0,2.7,25.8,77.9,6.1,-5.9,-0.26,0.765,2,117
+6,The First National Bank of Bemidji,Bemidji,MN,3. $1B-$10B,1079.0,0.8,45.9,64.6,8.1,0.3,-0.33,0.765,1,17
+7,Citizens Bank & Trust Co.,Hutchinson,MN,2. $250M-$1B,329.0,1.2,38.9,55.2,5.0,-9.1,0.25,0.762,3,79
+8,Citizens Bank Minnesota,New Ulm,MN,2. $250M-$1B,596.0,1.0,26.3,80.5,9.0,-5.4,-0.03,0.76,4,79
+9,East Wisconsin Savings Bank,Kaukauna,WI,2. $250M-$1B,266.0,4.0,19.9,82.2,5.3,-15.0,-0.33,0.759,2,79
+10,The Peshtigo National Bank,Peshtigo,WI,2. $250M-$1B,300.0,2.2,28.9,79.5,7.2,-0.8,0.04,0.751,3,79
+11,"Clare Bank, National Association",Platteville,WI,2. $250M-$1B,332.0,1.2,43.8,63.9,9.4,-16.2,0.11,0.751,3,79
+12,Bonanza Valley State Bank,Brooten,MN,1. Under $250M,75.0,1.0,9.3,106.7,9.3,-11.9,0.08,0.748,1,126
+13,First National Bank & Trust Company,Clinton,IL,2. $250M-$1B,388.0,2.1,49.8,42.7,1.0,-4.9,-0.05,0.748,3,117
+14,Washington State Bank,Washington,IL,1. Under $250M,79.0,2.3,58.6,42.3,7.1,-6.3,-0.0,0.74,1,156
+15,Village Bank,Saint Francis,MN,2. $250M-$1B,412.0,2.3,22.6,79.8,7.1,-6.5,0.21,0.736,5,79

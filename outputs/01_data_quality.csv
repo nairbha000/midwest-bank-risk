@@ -1,0 +1,8 @@
+check_name,issues
+duplicate bank-quarters,0
+zero or missing assets,0
+missing NIM or ROA,0
+domestic deposits > total deposits,0
+equity > assets,0
+banks missing the latest quarter (exits),150
+financial rows with no matching bank name,141

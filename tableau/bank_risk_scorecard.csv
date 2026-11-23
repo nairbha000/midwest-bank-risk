@@ -1,0 +1,707 @@
+cert,name,city,state,size_tier,assets_mm,cash_pct,securities_pct,loan_to_deposit_pct,equity_pct,deposits_vs_2022_peak_pct,nim_change_pts,risk_score,risk_rank
+16249,Devon Bank,Chicago,IL,2. $250M-$1B,419.0,1.8,43.6,73.8,6.0,-32.9,0.31,0.811,1
+14769,DMB Community Bank,Madison,WI,2. $250M-$1B,835.0,0.5,16.1,112.4,10.6,-18.5,-1.29,0.785,2
+17863,Sterling State Bank,Austin,MN,2. $250M-$1B,462.0,3.2,27.2,84.8,6.9,-10.9,0.14,0.778,3
+18885,Neighborhood National Bank,Mora,MN,2. $250M-$1B,312.0,1.5,31.5,76.4,7.6,-11.6,0.36,0.77,4
+3722,Prospect Bank,Paris,IL,2. $250M-$1B,716.0,2.7,25.8,77.9,6.1,-5.9,-0.26,0.765,5
+5093,The First National Bank of Bemidji,Bemidji,MN,3. $1B-$10B,1079.0,0.8,45.9,64.6,8.1,0.3,-0.33,0.765,6
+10218,Citizens Bank & Trust Co.,Hutchinson,MN,2. $250M-$1B,329.0,1.2,38.9,55.2,5.0,-9.1,0.25,0.762,7
+8200,Citizens Bank Minnesota,New Ulm,MN,2. $250M-$1B,596.0,1.0,26.3,80.5,9.0,-5.4,-0.03,0.76,8
+30313,East Wisconsin Savings Bank,Kaukauna,WI,2. $250M-$1B,266.0,4.0,19.9,82.2,5.3,-15.0,-0.33,0.759,9
+5317,The Peshtigo National Bank,Peshtigo,WI,2. $250M-$1B,300.0,2.2,28.9,79.5,7.2,-0.8,0.04,0.751,10
+1022,"Clare Bank, National Association",Platteville,WI,2. $250M-$1B,332.0,1.2,43.8,63.9,9.4,-16.2,0.11,0.751,11
+10993,Bonanza Valley State Bank,Brooten,MN,1. Under $250M,75.0,1.0,9.3,106.7,9.3,-11.9,0.08,0.748,12
+3639,First National Bank & Trust Company,Clinton,IL,2. $250M-$1B,388.0,2.1,49.8,42.7,1.0,-4.9,-0.05,0.748,13
+16667,Washington State Bank,Washington,IL,1. Under $250M,79.0,2.3,58.6,42.3,7.1,-6.3,-0.0,0.74,14
+33761,Village Bank,Saint Francis,MN,2. $250M-$1B,412.0,2.3,22.6,79.8,7.1,-6.5,0.21,0.736,15
+9080,Holcomb Bank,Rochelle,IL,2. $250M-$1B,305.0,3.5,18.5,95.5,7.4,-8.8,0.39,0.734,16
+33805,Community Bank of Elmhurst,Elmhurst,IL,1. Under $250M,194.0,2.1,31.7,70.8,6.0,-4.6,0.35,0.726,17
+18361,Coulee Bank,La Crosse,WI,2. $250M-$1B,524.0,4.0,17.6,92.1,7.5,-3.9,0.08,0.721,18
+11741,Solutions Bank,Forreston,IL,2. $250M-$1B,492.0,3.5,38.5,63.5,5.7,-6.6,0.22,0.718,19
+15271,First State Bank,New London,WI,2. $250M-$1B,558.0,1.7,21.6,87.1,8.9,-7.8,0.49,0.718,20
+5097,First Bank Blue Earth,Blue Earth,MN,2. $250M-$1B,323.0,4.3,27.9,74.0,7.4,-2.2,-0.46,0.715,21
+5136,First Bank Elk River,Elk River,MN,2. $250M-$1B,369.0,1.3,16.9,100.8,8.4,-17.5,0.92,0.715,22
+9751,21st Century Bank,Loretto,MN,2. $250M-$1B,895.0,2.7,20.9,101.2,9.2,8.3,-0.52,0.713,23
+11729,CIBM Bank,Champaign,IL,2. $250M-$1B,820.0,1.1,15.2,98.6,9.8,2.0,-0.2,0.71,24
+9735,State Bank of New Richland,New Richland,MN,1. Under $250M,124.0,1.9,6.5,134.9,9.8,-2.8,-0.63,0.707,25
+3792,The Fairfield National Bank,Fairfield,IL,2. $250M-$1B,621.0,1.7,44.7,68.9,10.4,-7.5,0.16,0.703,26
+6195,Sterling Bank,Barron,WI,2. $250M-$1B,352.0,1.7,24.3,81.2,9.2,2.4,0.01,0.696,27
+14960,State Bank of Reeseville,Reeseville,WI,1. Under $250M,170.0,0.8,40.2,66.1,7.8,20.6,-0.15,0.695,28
+26499,American National Bank of Minnesota,Baxter,MN,2. $250M-$1B,473.0,1.2,1.7,109.7,10.7,-6.8,-0.52,0.694,29
+28614,"The Equitable Bank, S.S.B.",Wauwatosa,WI,2. $250M-$1B,327.0,1.6,6.9,98.2,9.4,-5.8,0.16,0.691,30
+58602,Reliance Bank,Faribault,MN,2. $250M-$1B,334.0,1.5,23.6,85.8,8.5,23.4,-0.49,0.689,31
+9340,"Farmers & Merchants State Bank of New York Mills, Incorporated",New York Mills,MN,1. Under $250M,83.0,2.0,48.0,53.1,8.6,-0.7,0.23,0.687,32
+17514,Banterra Bank,Marion,IL,3. $1B-$10B,3359.0,1.6,16.1,87.4,6.7,20.1,-0.12,0.683,33
+19254,Heritage Bank National Association,Spicer,MN,2. $250M-$1B,361.0,4.3,7.0,105.7,10.5,-28.2,-1.19,0.682,34
+10576,First Southeast Bank,Harmony,MN,1. Under $250M,158.0,1.5,8.8,117.2,7.6,1.5,0.61,0.68,35
+29188,Fox Valley Savings Bank,Fond Du Lac,WI,2. $250M-$1B,387.0,1.3,23.7,85.6,13.9,-9.5,0.02,0.678,36
+19772,IncredibleBank,Wausau,WI,3. $1B-$10B,2104.0,2.4,15.8,89.0,7.7,9.6,-0.09,0.676,37
+19608,The Park Bank,Madison,WI,3. $1B-$10B,1538.0,1.4,11.0,103.5,10.2,5.7,-0.52,0.675,38
+10967,"F & M Community Bank, National Association",Preston,MN,1. Under $250M,211.0,1.8,16.5,80.7,8.2,4.1,-0.1,0.674,39
+5229,Foresight Bank,Plainview,MN,2. $250M-$1B,434.0,1.0,14.8,101.1,9.5,19.8,-0.34,0.674,39
+10011,Woodford State Bank,Monroe,WI,2. $250M-$1B,523.0,1.2,18.5,96.7,6.3,27.1,0.42,0.674,41
+9349,First State Bank of Fountain,Fountain,MN,1. Under $250M,41.0,7.7,51.9,27.9,5.7,-3.9,-0.37,0.67,42
+1607,The Bank of Elk River,Elk River,MN,2. $250M-$1B,719.0,1.8,32.3,68.4,6.8,8.5,0.36,0.669,43
+5247,First National Bank Minnesota,Saint Peter,MN,2. $250M-$1B,438.0,1.8,16.7,87.0,9.9,-2.9,0.19,0.668,44
+16318,Marseilles Bank,Marseilles,IL,1. Under $250M,78.0,8.2,43.9,52.3,5.5,-4.2,-0.01,0.667,45
+9079,The Harvard State Bank,Harvard,IL,2. $250M-$1B,331.0,2.6,33.0,65.0,8.2,-3.3,0.45,0.666,46
+5295,PremierBank,Fort Atkinson,WI,2. $250M-$1B,584.0,2.8,24.9,86.6,8.6,-5.1,0.76,0.665,47
+3827,The Old Exchange National Bank of Okawville,Okawville,IL,1. Under $250M,91.0,4.2,52.1,48.1,8.5,-4.2,0.17,0.664,48
+5278,First Financial Bank in Winnebago,Winnebago,MN,1. Under $250M,58.0,1.8,34.2,72.5,11.4,-3.8,0.03,0.663,49
+16906,State Bank of Taunton,Taunton,MN,1. Under $250M,47.0,2.0,24.7,70.4,10.5,-30.8,0.25,0.663,50
+3808,The Litchfield National Bank,Litchfield,IL,1. Under $250M,136.0,4.6,31.8,67.9,8.1,1.8,-0.08,0.66,51
+15945,Forest Park National Bank and Trust Company,Forest Park,IL,2. $250M-$1B,322.0,4.5,14.7,86.7,7.9,-3.9,0.22,0.66,52
+15621,First Farmers & Merchants State Bank of Grand Meadow,Grand Meadow,MN,1. Under $250M,93.0,3.3,12.9,90.4,9.3,-6.9,0.25,0.66,53
+10804,Du Quoin State Bank,Du Quoin,IL,1. Under $250M,148.0,1.9,60.4,34.2,4.1,8.1,0.37,0.659,54
+12512,Community First Bank,Rosholt,WI,1. Under $250M,98.0,2.3,29.0,74.0,8.9,-18.6,0.92,0.657,55
+2455,The Bank of Brodhead,Brodhead,WI,2. $250M-$1B,422.0,1.2,22.7,86.8,8.9,50.3,-0.09,0.656,56
+16111,Highland Bank,Saint Paul,MN,2. $250M-$1B,776.0,2.0,24.3,80.2,7.4,26.2,0.09,0.655,57
+15152,Black River Country Bank,Black River Falls,WI,1. Under $250M,102.0,2.6,16.0,92.2,7.6,-2.8,0.79,0.655,58
+5221,The First National Bank of Osakis,Osakis,MN,1. Under $250M,98.0,1.2,10.0,100.4,9.3,1.0,0.53,0.652,59
+5336,Pillar Bank,Baldwin,WI,2. $250M-$1B,267.0,4.8,30.6,79.0,7.9,-3.6,0.66,0.652,60
+16250,Marquette Bank,Chicago,IL,3. $1B-$10B,2095.0,3.5,22.3,79.8,9.1,-0.7,0.18,0.652,61
+12107,Farmers State Bank,Elmwood,IL,1. Under $250M,67.0,4.3,42.3,57.7,3.9,2.2,0.36,0.65,62
+5364,The First National Bank of River Falls,River Falls,WI,2. $250M-$1B,325.0,4.1,37.2,57.9,7.2,-7.7,0.63,0.649,63
+18569,Peoples State Bank,Wausau,WI,3. $1B-$10B,1502.0,3.8,16.1,95.4,9.6,2.0,0.06,0.648,64
+15779,The Farmers & Merchants Bank,Berlin,WI,2. $250M-$1B,949.0,1.7,18.0,93.1,9.2,44.6,-0.26,0.647,65
+8536,ProGrowth Bank,Nicollet,MN,2. $250M-$1B,365.0,3.3,72.1,24.6,5.5,25.3,-1.39,0.647,65
+11686,State Bank of Cherry,Cherry,IL,1. Under $250M,138.0,3.5,27.3,87.1,11.2,1.6,-0.0,0.646,67
+13264,Bank of Luxemburg,Luxemburg,WI,2. $250M-$1B,723.0,1.6,17.4,88.0,8.3,21.5,0.18,0.646,68
+29535,DeWitt Savings Bank,Clinton,IL,1. Under $250M,173.0,2.8,44.2,59.2,9.3,3.6,0.1,0.644,69
+10212,Commerce Bank,Geneva,MN,1. Under $250M,220.0,3.5,11.1,117.3,13.2,-32.2,0.17,0.643,70
+28480,Columbia Savings and Loan Association,Milwaukee,WI,1. Under $250M,21.0,8.3,0.2,83.4,5.5,-22.1,-0.2,0.639,71
+1098,Root River State Bank,Chatfield,MN,1. Under $250M,87.0,11.0,46.7,34.8,7.1,-4.5,-0.26,0.639,72
+899,The Gerber State Bank,Argenta,IL,1. Under $250M,101.0,1.8,49.6,60.2,9.9,-10.6,0.86,0.638,73
+14761,1NB Bank,Carlyle,IL,2. $250M-$1B,319.0,2.0,26.8,81.6,9.4,0.3,0.66,0.638,73
+1415,Northwoods Bank of Minnesota,Park Rapids,MN,1. Under $250M,141.0,3.9,37.3,61.3,9.2,-7.8,0.5,0.638,75
+5306,The Stephenson National Bank and Trust,Marinette,WI,2. $250M-$1B,677.0,2.5,20.1,83.7,9.1,1.4,0.45,0.637,76
+10382,Farmers & Merchants Bank & Trust,Marinette,WI,1. Under $250M,175.0,1.9,24.3,82.7,9.4,-6.7,0.96,0.635,77
+9536,Community State Bank,Union Grove,WI,2. $250M-$1B,667.0,2.0,25.7,58.6,6.1,2.2,0.49,0.633,78
+9770,First State Bank Southwest,Pipestone,MN,2. $250M-$1B,410.0,1.8,33.6,63.0,6.7,2.1,0.82,0.632,79
+30819,Community Partners Savings Bank,Salem,IL,2. $250M-$1B,288.0,1.6,46.9,56.9,10.3,8.0,0.03,0.632,80
+28865,MidCountry Bank,Minneapolis,MN,3. $1B-$10B,1071.0,4.6,21.1,86.6,12.5,-9.1,-0.18,0.632,81
+10434,State Bank of Graymont,Graymont,IL,2. $250M-$1B,313.0,2.8,30.3,71.8,11.9,-7.0,0.08,0.631,82
+13032,Citizens First Bank,Viroqua,WI,2. $250M-$1B,344.0,1.3,19.9,89.1,9.6,3.9,0.64,0.631,83
+14574,Odin State Bank,Odin,MN,1. Under $250M,82.0,0.6,23.4,79.7,8.2,42.2,0.22,0.631,84
+11310,The Bank of Herrin,Herrin,IL,2. $250M-$1B,349.0,2.0,28.1,70.2,6.2,10.0,0.56,0.63,85
+35480,Crown Bank,Edina,MN,2. $250M-$1B,402.0,6.7,14.5,91.0,8.1,7.8,-0.95,0.63,86
+29009,Liberty Bank for Savings,Chicago,IL,2. $250M-$1B,869.0,0.4,33.8,82.2,23.4,-5.7,0.49,0.63,87
+34752,First Community Bank of Hillsboro,Hillsboro,IL,1. Under $250M,133.0,4.3,26.8,84.6,10.9,-23.9,0.6,0.628,88
+34836,North American Banking Company,Roseville,MN,3. $1B-$10B,1474.0,5.7,32.3,71.3,6.8,-2.3,0.61,0.627,89
+8821,United Farmers State Bank,Adams,MN,1. Under $250M,234.0,1.8,4.8,112.0,9.8,5.3,0.2,0.627,90
+3840,The FNB Community Bank,Vandalia,IL,2. $250M-$1B,499.0,1.7,30.8,72.3,10.0,-1.1,0.61,0.627,91
+17062,State Bank of Bellingham,Bellingham,MN,1. Under $250M,46.0,4.0,42.5,58.1,11.7,-11.3,0.01,0.626,92
+1040,Midland States Bank,Effingham,IL,3. $1B-$10B,6692.0,4.5,24.8,73.2,9.2,-11.8,0.52,0.626,93
+9351,State Bank of Lake Park,Lake Park,MN,1. Under $250M,47.0,6.6,34.3,60.7,9.2,-1.2,-0.23,0.624,94
+11608,BLC Community Bank,Little Chute,WI,2. $250M-$1B,475.0,2.8,12.1,102.0,9.3,22.3,-0.15,0.623,95
+58057,Tradition Capital Bank,Wayzata,MN,3. $1B-$10B,2717.0,3.2,12.5,106.0,8.4,37.6,-0.1,0.623,96
+11734,Flanagan State Bank,Flanagan,IL,2. $250M-$1B,300.0,1.9,31.0,65.6,6.7,12.2,0.59,0.622,97
+8207,Prairie Sun Bank,Milan,MN,1. Under $250M,107.0,5.9,13.2,86.2,9.9,-10.3,-0.02,0.622,98
+3711,Midwest Bank,Monmouth,IL,2. $250M-$1B,736.0,4.4,28.6,74.8,8.3,3.4,0.41,0.621,99
+10843,Citizens Bank of Chatsworth,Chatsworth,IL,1. Under $250M,36.0,10.3,35.2,53.9,9.6,-18.4,-0.27,0.62,100
+9259,Farmers State Bank of Hoffman,Hoffman,IL,1. Under $250M,232.0,1.4,44.3,67.3,9.3,0.7,0.95,0.62,101
+1402,Citizens Alliance Bank,Clara City,MN,3. $1B-$10B,1436.0,3.9,20.0,82.0,9.9,3.8,-0.22,0.62,101
+3818,The First Bank and Trust Company of Murphysboro,Murphysboro,IL,1. Under $250M,83.0,6.0,23.1,66.0,7.9,-11.7,0.42,0.619,103
+10167,Citizens State Bank of Roseau,Roseau,MN,2. $250M-$1B,291.0,1.0,39.9,67.3,11.9,-6.6,0.62,0.619,104
+10998,FM Bank,Waseca,MN,2. $250M-$1B,738.0,1.6,27.2,77.3,7.9,38.9,0.4,0.619,105
+12410,La Salle State Bank,La Salle,IL,1. Under $250M,183.0,4.9,45.4,54.3,5.9,14.2,0.13,0.619,106
+11306,FNBC Bank & Trust,La Grange,IL,2. $250M-$1B,582.0,5.7,35.2,61.8,9.3,-14.5,0.49,0.618,107
+12354,Hustisford State Bank,Hustisford,WI,1. Under $250M,80.0,4.8,21.9,92.5,13.7,-6.5,0.04,0.618,108
+58114,Bank of Belleville,Belleville,IL,2. $250M-$1B,563.0,6.3,19.3,94.3,7.2,24.2,0.08,0.618,109
+27664,"Sterling Federal Bank, F.S.B.",Sterling,IL,2. $250M-$1B,482.0,2.6,18.8,81.3,7.2,-5.1,1.11,0.617,110
+9728,First Security Bank,Byron,MN,1. Under $250M,162.0,6.6,16.2,98.6,7.0,40.2,-0.52,0.617,111
+15578,Integrity Bank Plus,Wabasso,MN,1. Under $250M,93.0,1.2,19.6,80.0,10.7,-2.2,0.47,0.617,112
+11702,Shelby County State Bank,Shelbyville,IL,2. $250M-$1B,363.0,1.0,26.7,78.6,8.4,7.9,0.91,0.617,112
+33664,State Bank of India,Chicago,IL,3. $1B-$10B,4321.0,2.7,1.9,124.3,,78.3,0.0,0.617,114
+3814,The City National Bank of Metropolis,Metropolis,IL,2. $250M-$1B,444.0,4.0,37.3,71.2,10.7,-10.5,0.52,0.615,115
+10197,Hometown Community Bank,Cyrus,MN,1. Under $250M,106.0,1.7,10.6,99.1,9.0,20.7,0.3,0.615,116
+57603,Falcon National Bank,Foley,MN,2. $250M-$1B,872.0,3.5,8.7,95.2,10.6,-1.4,-0.02,0.614,117
+10958,United Prairie Bank,Mountain Lake,MN,2. $250M-$1B,939.0,1.7,10.5,99.7,10.2,11.0,0.1,0.613,118
+28841,Community Savings Bank,Chicago,IL,2. $250M-$1B,410.0,3.3,34.2,65.6,11.5,-7.9,0.26,0.611,119
+11715,Bank of Yates City,Yates City,IL,1. Under $250M,89.0,4.1,26.5,72.5,9.1,6.2,0.09,0.61,120
+12517,Bank Five Nine,Oconomowoc,WI,3. $1B-$10B,2533.0,1.4,13.3,97.3,9.6,50.1,-0.01,0.61,121
+28983,Ladysmith Federal Savings and Loan Association,Ladysmith,WI,1. Under $250M,93.0,4.3,14.9,99.9,8.2,-0.1,0.86,0.61,122
+57359,American Eagle Bank,South Elgin,IL,2. $250M-$1B,485.0,5.9,0.3,121.6,8.4,9.8,-0.66,0.609,123
+28105,"First Robinson Savings Bank, National Association",Robinson,IL,2. $250M-$1B,512.0,2.7,28.4,81.4,8.0,3.8,1.1,0.608,124
+13813,First National Bank in Pinckneyville,Pinckneyville,IL,1. Under $250M,138.0,0.9,43.4,55.6,8.4,-1.2,1.37,0.608,125
+11670,Central Bank Illinois,Geneseo,IL,3. $1B-$10B,1462.0,3.1,22.5,89.3,10.4,8.4,0.28,0.606,126
+16659,Northeast Bank,Minneapolis,MN,2. $250M-$1B,837.0,2.9,25.2,77.7,8.4,8.8,0.54,0.606,127
+14995,River Bank,Stoddard,WI,3. $1B-$10B,1019.0,5.7,7.6,111.3,12.2,-8.0,-0.32,0.606,128
+17572,First National Bank in Taylorville,Taylorville,IL,1. Under $250M,200.0,2.8,46.7,51.7,11.8,-17.0,0.49,0.605,129
+9769,The First State Bank of Rosemount,Rosemount,MN,1. Under $250M,146.0,3.5,18.5,73.4,4.7,35.4,-0.51,0.602,130
+17470,First Bank Chicago,Highland Park,IL,3. $1B-$10B,2229.0,6.8,21.1,85.0,8.9,10.8,-0.25,0.602,131
+8714,Unity Bank,Augusta,WI,2. $250M-$1B,575.0,7.3,14.3,82.9,9.0,-6.9,0.19,0.602,132
+1391,Arlington State Bank,Arlington,MN,1. Under $250M,57.0,17.3,44.1,37.5,6.1,-21.8,0.42,0.602,133
+3826,The First National Bank of Okawville,Okawville,IL,1. Under $250M,66.0,3.6,58.0,35.7,11.0,-25.5,0.56,0.599,134
+12113,Germantown Trust & Savings Bank,Breese,IL,2. $250M-$1B,524.0,1.4,38.9,65.5,8.6,10.4,0.79,0.598,135
+11409,Valley Premier Bank,Hawley,MN,1. Under $250M,141.0,2.4,28.5,70.1,9.0,8.7,0.47,0.598,135
+10973,Alliance Bank,Lake City,MN,2. $250M-$1B,756.0,5.5,11.6,92.0,10.2,-9.1,0.37,0.598,137
+27989,OSB Community Bank,Ottawa,IL,2. $250M-$1B,356.0,3.8,4.2,104.1,11.4,-0.7,-0.43,0.597,138
+1808,Better Banks,Peoria,IL,2. $250M-$1B,446.0,5.4,25.2,72.9,8.0,-2.6,0.65,0.597,139
+10849,Tompkins State Bank,Avon,IL,2. $250M-$1B,303.0,3.2,35.8,61.3,9.4,7.0,0.28,0.596,140
+16666,Itasca Bank & Trust Co.,Itasca,IL,2. $250M-$1B,771.0,3.5,20.6,80.7,9.6,-2.3,0.6,0.595,141
+11415,Harvest Bank,Kimball,MN,2. $250M-$1B,355.0,3.0,23.4,75.4,8.3,53.2,-0.19,0.594,142
+30656,North County Savings Bank,Red Bud,IL,1. Under $250M,63.0,13.8,38.9,48.9,8.0,-10.4,0.32,0.594,142
+12661,GreenLeaf Bank,Greenleaf,WI,1. Under $250M,159.0,5.4,31.5,65.6,7.9,7.2,0.35,0.593,144
+29227,Washington Savings Bank,Effingham,IL,2. $250M-$1B,585.0,3.2,29.4,69.9,11.5,-2.6,0.22,0.593,145
+8833,Currie State Bank,Currie,MN,1. Under $250M,100.0,1.5,0.0,98.6,10.7,11.7,-0.48,0.593,146
+14222,Security Financial Bank,Durand,WI,3. $1B-$10B,1041.0,1.7,21.5,90.3,9.5,9.7,0.87,0.592,147
+16704,BANKWEST,Rockford,MN,1. Under $250M,240.0,3.2,34.4,62.2,8.2,-12.0,1.66,0.591,148
+30043,Beardstown Savings s.b.,Beardstown,IL,1. Under $250M,79.0,4.3,38.2,69.4,9.2,7.1,0.43,0.59,149
+5116,Granite Bank,Cold Spring,MN,2. $250M-$1B,353.0,1.8,4.5,107.7,8.9,42.3,0.15,0.59,149
+16863,Citizens Independent Bank,Saint Louis Park,MN,2. $250M-$1B,314.0,3.1,26.8,77.5,9.9,-19.3,1.24,0.59,151
+1900,First Independent Bank,Russell,MN,2. $250M-$1B,632.0,3.3,21.6,82.0,9.7,22.7,-0.1,0.59,152
+9263,Stillman BancCorp N.A.,Stillman Valley,IL,2. $250M-$1B,646.0,8.2,42.3,52.6,7.7,2.9,0.29,0.589,153
+8700,Waldo State Bank,Waldo,WI,1. Under $250M,154.0,1.8,13.0,92.1,9.8,25.1,0.13,0.588,154
+29293,"Cumberland Federal Bank, FSB",Cumberland,WI,2. $250M-$1B,342.0,0.6,46.0,60.9,9.4,43.5,0.38,0.588,155
+12814,Peoples State Bank,Prairie Du Chien,WI,2. $250M-$1B,993.0,2.8,26.7,78.6,10.2,-0.1,0.71,0.587,156
+13242,Farmers & Merchants State Bank,Waterloo,WI,1. Under $250M,246.0,3.0,6.1,115.7,10.9,1.6,0.26,0.587,157
+11595,Community First Bank,Boscobel,WI,2. $250M-$1B,634.0,5.2,26.1,75.6,10.1,-0.8,0.3,0.587,158
+8191,The First State Bank of Red Wing,Red Wing,MN,1. Under $250M,86.0,17.1,39.7,41.2,3.6,-7.3,0.37,0.587,159
+16413,Bank of Stronghurst,Stronghurst,IL,1. Under $250M,88.0,3.2,40.7,52.2,10.9,-5.3,0.44,0.586,160
+1417,Woodlands National Bank,Hinckley,MN,2. $250M-$1B,331.0,17.8,40.7,40.1,9.3,-13.3,-0.14,0.586,161
+8865,Heritage Bank Minnesota,West Concord,MN,1. Under $250M,121.0,4.5,8.7,89.1,6.4,37.1,-0.37,0.586,161
+16160,Waukesha State Bank,Waukesha,WI,3. $1B-$10B,1625.0,2.4,16.6,93.2,10.9,-0.0,0.6,0.586,163
+9332,Bank of Maple Plain,Maple Plain,MN,1. Under $250M,86.0,6.3,46.1,52.0,11.4,-24.5,0.32,0.586,163
+14674,The First National Bank in Amboy,Amboy,IL,2. $250M-$1B,325.0,4.7,52.2,49.6,9.1,3.7,0.42,0.585,165
+29449,North Side Federal Savings and Loan Association of Chicago,Chicago,IL,1. Under $250M,42.0,9.5,9.3,91.6,8.9,-23.2,0.56,0.584,166
+3719,"American Commercial Bank & Trust, National Association",Ottawa,IL,3. $1B-$10B,2069.0,1.7,9.9,93.8,9.1,69.6,0.05,0.584,166
+13058,Hiawatha National Bank,Hager City,WI,2. $250M-$1B,781.0,3.3,19.4,94.2,11.1,22.0,-0.23,0.584,168
+11225,First Community Bank,Milton,WI,1. Under $250M,159.0,2.6,16.9,86.5,9.5,10.5,0.39,0.584,169
+29980,Midland Federal Savings and Loan Association,Bridgeview,IL,1. Under $250M,111.0,3.1,50.0,49.4,8.7,-15.3,2.52,0.583,170
+16656,Security State Bank of Aitkin,Aitkin,MN,1. Under $250M,114.0,7.2,37.3,52.5,5.5,-6.5,0.89,0.583,171
+21525,Cornerstone State Bank,Montgomery,MN,1. Under $250M,247.0,2.4,30.6,67.1,8.1,4.1,0.95,0.582,172
+14266,National Bank of Commerce,Superior,WI,3. $1B-$10B,2233.0,1.9,17.1,92.0,9.8,76.9,0.09,0.582,173
+2467,Citizens State Bank,Cadott,WI,1. Under $250M,238.0,1.7,10.3,100.5,8.9,28.5,0.51,0.581,174
+23537,Bankers' Bank,Madison,WI,3. $1B-$10B,1469.0,3.4,14.1,116.2,13.3,-21.2,0.85,0.579,175
+10175,Security State Bank of Hibbing,Hibbing,MN,1. Under $250M,152.0,4.0,26.8,75.2,9.2,-20.7,1.65,0.578,176
+10561,Arcadian Bank,Hartland,MN,1. Under $250M,242.0,1.2,16.7,87.4,11.8,16.7,0.04,0.578,177
+5297,FORTE BANK,Hartford,WI,2. $250M-$1B,404.0,2.4,10.4,99.1,10.6,8.4,0.26,0.578,177
+2468,Northwestern Bank,Chippewa Falls,WI,2. $250M-$1B,726.0,3.7,11.5,102.1,10.4,-3.3,0.71,0.576,179
+1781,First State Bank Shannon-Polo,Shannon,IL,1. Under $250M,190.0,9.2,30.5,64.6,8.4,-12.2,0.65,0.576,180
+9760,Community Bank Mankato,Vernon Center,MN,2. $250M-$1B,538.0,3.2,4.4,99.4,9.5,18.1,-0.06,0.575,181
+15873,Milledgeville State Bank,Milledgeville,IL,1. Under $250M,215.0,5.6,24.6,81.0,9.4,27.7,-0.3,0.575,182
+13430,Wadena State Bank,Wadena,MN,1. Under $250M,207.0,7.2,26.3,69.4,8.7,-8.9,0.67,0.575,183
+15565,First Southern Bank,Marion,IL,3. $1B-$10B,1042.0,3.7,28.2,71.7,10.8,-4.4,0.58,0.574,184
+29120,"PyraMax Bank, FSB",Greenfield,WI,2. $250M-$1B,589.0,7.3,16.0,102.0,11.0,-1.5,0.32,0.573,185
+10788,Illini State Bank,Oglesby,IL,1. Under $250M,172.0,5.7,27.3,85.5,14.3,-0.4,0.09,0.572,186
+35237,"John Deere Financial, f.s.b.",Middleton,WI,3. $1B-$10B,4935.0,0.0,0.0,314.1,18.0,6.8,-0.27,0.572,186
+57336,Drake Bank,Saint Paul,MN,1. Under $250M,247.0,9.2,11.6,88.8,7.0,17.2,-0.4,0.572,188
+11232,Bank of Milton,Milton,WI,1. Under $250M,221.0,4.3,17.1,87.5,8.3,10.6,0.59,0.571,189
+29800,Lisle Savings Bank,Lisle,IL,2. $250M-$1B,545.0,3.9,31.0,77.3,24.9,-12.3,0.43,0.571,190
+8544,United Community Bank,Perham,MN,2. $250M-$1B,359.0,6.7,25.8,64.6,8.2,5.2,0.16,0.57,191
+35223,First Secure Community Bank,Sugar Grove,IL,2. $250M-$1B,529.0,9.5,11.8,90.5,8.9,-3.2,0.36,0.57,192
+33812,American National Bank - Fox Cities,Appleton,WI,2. $250M-$1B,433.0,2.6,15.9,93.5,12.5,14.0,-0.17,0.57,193
+29294,Prevail Bank,Medford,WI,3. $1B-$10B,1028.0,3.8,16.1,93.3,13.3,0.7,0.17,0.57,194
+12384,Jersey State Bank,Jerseyville,IL,1. Under $250M,190.0,3.2,39.1,57.2,11.0,-0.9,0.45,0.569,195
+3761,The First National Bank of Ava,Ava,IL,1. Under $250M,78.0,1.6,37.4,63.5,10.9,4.9,0.59,0.569,196
+12087,Spring Valley City Bank,Spring Valley,IL,1. Under $250M,207.0,4.5,32.1,69.1,12.5,-7.0,0.36,0.568,197
+15136,Bank of Wisconsin Dells,Wisconsin Dells,WI,3. $1B-$10B,1080.0,2.3,16.3,89.5,11.3,9.0,0.27,0.568,198
+10984,Security Bank Minnesota,Albert Lea,MN,1. Under $250M,145.0,4.9,18.8,85.0,10.1,-8.5,0.78,0.567,199
+11739,BankOrion,Orion,IL,2. $250M-$1B,688.0,4.9,25.4,75.9,8.4,4.6,0.67,0.567,200
+902,Byron Bank,Byron,IL,2. $250M-$1B,384.0,4.9,25.8,74.5,8.3,12.3,0.42,0.566,201
+10383,State Bank Financial,La Crosse,WI,2. $250M-$1B,512.0,3.3,23.6,78.5,9.4,-2.3,1.01,0.566,202
+3701,"Resource Bank, National Association",Dekalb,IL,2. $250M-$1B,869.0,5.3,33.5,63.3,7.6,9.9,0.54,0.565,203
+5249,Minnesota National Bank,Sauk Centre,MN,2. $250M-$1B,298.0,2.3,12.8,93.8,10.1,-3.5,1.04,0.565,204
+58214,Town Center Bank,Frankfort,IL,1. Under $250M,181.0,7.9,8.2,101.7,11.3,-1.7,-0.22,0.564,205
+30969,First FSB of Mascoutah,Mascoutah,IL,1. Under $250M,207.0,3.1,15.9,87.3,9.8,28.5,0.07,0.564,206
+3830,The First National Bank of Raymond,Raymond,IL,1. Under $250M,187.0,8.1,46.2,47.4,7.5,-3.7,0.84,0.563,207
+34074,Capitol Bank,Madison,WI,2. $250M-$1B,565.0,4.0,16.1,89.8,12.3,1.5,0.12,0.563,208
+1905,"Profinium, Inc.",Truman,MN,2. $250M-$1B,533.0,8.5,13.0,85.5,9.3,-1.2,0.17,0.562,209
+1610,The State Bank of Faribault,Faribault,MN,2. $250M-$1B,329.0,6.7,33.0,58.4,7.2,9.6,0.37,0.561,210
+28513,"WaterStone Bank, SSB",Wauwatosa,WI,3. $1B-$10B,2253.0,1.7,10.5,123.7,14.7,10.7,0.19,0.561,211
+18402,Blackhawk Bank & Trust,Milan,IL,3. $1B-$10B,2037.0,1.1,34.4,78.3,9.6,22.2,1.05,0.561,212
+12388,Williamsville State Bank & Trust,Williamsville,IL,1. Under $250M,94.0,2.1,41.4,29.2,10.9,-16.7,0.94,0.56,213
+11682,Anna State Bank,Anna,IL,1. Under $250M,112.0,2.1,38.6,44.6,12.7,-0.9,0.32,0.56,214
+15597,Security State Bank of Kenyon,Kenyon,MN,1. Under $250M,72.0,3.3,14.1,85.4,12.1,-11.2,0.51,0.56,215
+926,Peoples National Bank of Kewanee,Kewanee,IL,2. $250M-$1B,588.0,8.0,61.0,31.2,10.0,-0.4,0.15,0.558,216
+10004,Ergo Bank,Markesan,WI,2. $250M-$1B,277.0,2.4,11.8,98.3,9.2,83.5,0.33,0.558,217
+9745,Home State Bank,Litchfield,MN,1. Under $250M,219.0,7.2,33.3,62.2,7.9,1.5,0.65,0.557,218
+58511,Platinum Bank,Oakdale,MN,2. $250M-$1B,739.0,3.2,7.3,107.1,8.2,21.9,0.64,0.557,218
+14560,Union State Bank,West Salem,WI,1. Under $250M,118.0,4.3,25.9,79.6,10.5,-0.0,0.64,0.557,220
+10853,West Central Bank,Ashland,IL,1. Under $250M,232.0,2.4,20.0,83.1,9.8,-1.1,1.14,0.557,221
+19795,AbbyBank,Abbotsford,WI,2. $250M-$1B,662.0,7.8,20.4,75.0,7.9,3.9,0.38,0.557,222
+10165,Farmers and Merchants State Bank of Pierz,Pierz,MN,2. $250M-$1B,336.0,3.9,27.2,70.7,7.0,2.0,1.21,0.555,223
+33753,Citizens Community Bank,Mascoutah,IL,2. $250M-$1B,531.0,8.4,36.2,61.2,8.9,11.5,0.02,0.555,224
+5115,The First National Bank of Cokato,Cokato,MN,1. Under $250M,138.0,8.1,23.8,72.6,7.0,15.4,0.2,0.555,225
+10474,Citizens State Bank,Lena,IL,2. $250M-$1B,453.0,1.4,27.0,73.5,9.4,15.7,0.81,0.555,226
+2469,Badger Bank,Fort Atkinson,WI,1. Under $250M,206.0,2.9,22.3,84.4,11.1,3.5,0.6,0.555,227
+10971,Prime Security Bank,Karlstad,MN,1. Under $250M,154.0,8.5,2.1,101.6,8.3,21.0,-0.99,0.555,228
+14911,Shell Lake State Bank,Shell Lake,WI,2. $250M-$1B,362.0,1.2,27.3,75.6,10.9,19.2,0.47,0.555,228
+3745,First Community Bank of Moultrie County,Sullivan,IL,1. Under $250M,120.0,12.4,39.2,47.9,7.5,0.6,0.4,0.555,230
+8851,Park State Bank,Duluth,MN,3. $1B-$10B,1492.0,7.2,28.3,74.1,9.8,17.1,-0.26,0.554,231
+11674,Warren-Boynton State Bank,New Berlin,IL,1. Under $250M,235.0,1.1,21.7,83.4,11.3,16.0,0.52,0.554,232
+34681,"Crystal Lake Bank and Trust Company, National Association",Crystal Lake,IL,3. $1B-$10B,2259.0,1.6,18.1,93.2,8.9,47.5,0.9,0.554,232
+14662,TrustBank,Olney,IL,2. $250M-$1B,640.0,2.4,8.6,97.0,10.0,46.2,-0.08,0.554,234
+13565,Bank of Sun Prairie,Sun Prairie,WI,2. $250M-$1B,841.0,5.0,19.6,82.6,10.0,24.7,-0.77,0.554,234
+3759,Anna-Jonesboro National Bank,Anna,IL,1. Under $250M,234.0,4.7,47.9,50.8,12.6,-15.1,0.55,0.553,236
+33131,First Farmers & Merchants National Bank,Fairmont,MN,1. Under $250M,140.0,4.2,11.5,99.8,9.9,0.6,0.77,0.553,237
+13454,Royal Bank,Elroy,WI,2. $250M-$1B,816.0,2.9,23.7,76.8,10.6,8.4,0.39,0.552,238
+13382,Farmers and Merchants State Bank of Springfield,Springfield,MN,1. Under $250M,140.0,8.2,24.1,72.4,8.6,-8.8,0.85,0.552,239
+8214,Farmers State Bank of Hamel,Hamel,MN,1. Under $250M,198.0,10.2,54.7,34.7,6.3,5.3,0.46,0.552,240
+5162,"My Kind of Bank, National Association",Ottertail,MN,2. $250M-$1B,423.0,2.3,19.2,80.7,8.0,38.9,0.62,0.551,241
+18429,Morton Community Bank,Morton,IL,3. $1B-$10B,5350.0,4.0,26.5,74.1,9.4,7.1,0.63,0.551,241
+15752,First State Bank,Mendota,IL,3. $1B-$10B,1559.0,3.7,9.5,98.1,11.0,3.4,0.32,0.551,243
+58210,Bridgewater Bank,Saint Louis Park,MN,3. $1B-$10B,5378.0,3.1,11.3,100.0,11.7,26.3,-0.61,0.551,244
+3834,Midwest National Bank,Sandoval,IL,1. Under $250M,123.0,6.5,8.9,88.1,7.1,53.1,-0.85,0.551,244
+58780,Spring Bank,Brookfield,WI,2. $250M-$1B,441.0,5.2,8.5,109.7,11.2,5.2,0.08,0.55,246
+3657,First American Bank,Elk Grove Village,IL,3. $1B-$10B,8626.0,1.8,55.0,60.1,8.1,17.4,1.32,0.55,247
+8210,Freeport State Bank,Freeport,MN,1. Under $250M,165.0,6.9,20.1,76.6,10.2,2.3,-0.0,0.549,248
+8537,BankCherokee,Saint Paul,MN,2. $250M-$1B,402.0,6.3,18.5,86.6,10.6,-8.3,0.71,0.549,248
+11601,Laona State Bank,Laona,WI,2. $250M-$1B,297.0,6.4,34.0,58.6,7.5,7.0,0.62,0.548,250
+15820,Red River State Bank,Halstad,MN,1. Under $250M,110.0,2.3,2.4,105.4,16.1,-23.6,0.7,0.547,251
+15799,Premier Community Bank,Marion,WI,2. $250M-$1B,552.0,3.7,18.2,80.2,7.7,16.3,0.69,0.547,252
+34162,West Pointe Bank,Oshkosh,WI,2. $250M-$1B,369.0,1.0,7.9,116.0,19.3,-10.4,0.97,0.547,253
+10816,Grand Rivers Community Bank,Grand Chain,IL,1. Under $250M,15.0,13.8,7.4,77.3,8.6,-28.2,0.19,0.547,254
+10458,Farmers State Bank & Trust Co.,Mount Sterling,IL,1. Under $250M,130.0,2.5,22.0,76.0,8.5,11.2,0.83,0.547,255
+17320,Peoples Bank & Trust,Pana,IL,2. $250M-$1B,657.0,2.1,28.2,80.2,10.6,-0.9,1.45,0.546,256
+21085,Bank of Ontario,Ontario,WI,1. Under $250M,79.0,2.2,7.8,94.8,14.0,7.5,-0.08,0.546,257
+28530,Forward Bank,Marshfield,WI,3. $1B-$10B,1283.0,1.9,17.1,90.5,9.3,26.8,0.82,0.545,258
+27723,"Security Bank, s.b.",Springfield,IL,1. Under $250M,244.0,8.3,30.9,73.5,9.3,-29.2,1.55,0.544,259
+34778,First Trust Bank of Illinois,Kankakee,IL,2. $250M-$1B,406.0,9.8,48.1,44.2,8.5,2.5,0.39,0.544,259
+11228,First Citizens State Bank,Whitewater,WI,2. $250M-$1B,525.0,2.1,19.0,109.2,17.7,2.8,0.72,0.544,261
+35406,BankVista,Sartell,MN,2. $250M-$1B,651.0,5.0,3.6,107.5,9.8,35.1,-1.1,0.544,262
+8693,Bluff View Bank,Galesville,WI,1. Under $250M,153.0,1.6,27.2,85.5,14.6,11.9,0.57,0.544,262
+29121,Union Savings Bank,Freeport,IL,1. Under $250M,182.0,6.7,25.0,69.4,7.9,-7.7,1.11,0.544,264
+11711,Bank of Rantoul,Rantoul,IL,2. $250M-$1B,286.0,10.2,52.6,42.3,9.6,1.0,0.18,0.543,265
+21988,Community State Bank of Rock Falls,Rock Falls,IL,2. $250M-$1B,318.0,4.9,22.7,75.8,10.8,-7.4,0.67,0.543,266
+1929,Farmers State Bank of Trimont,Trimont,MN,1. Under $250M,73.0,2.2,30.8,70.0,15.2,-5.3,0.65,0.543,267
+3787,Dieterich Bank,Effingham,IL,3. $1B-$10B,1554.0,2.4,23.0,78.0,8.7,15.7,0.88,0.543,268
+3677,The Havana National Bank,Havana,IL,2. $250M-$1B,333.0,4.7,20.5,98.1,11.3,-12.5,1.73,0.542,269
+57897,SouthernTrust Bank,Marion,IL,2. $250M-$1B,278.0,9.2,10.5,108.1,11.0,8.2,-1.58,0.542,270
+10194,Pine River State Bank,Pine River,MN,1. Under $250M,185.0,9.3,30.0,62.2,8.2,-1.2,0.65,0.541,271
+12511,Alliance Bank,Mondovi,WI,2. $250M-$1B,266.0,3.3,19.8,88.9,8.5,6.3,1.46,0.541,272
+17453,Apple River State Bank,Apple River,IL,2. $250M-$1B,675.0,8.3,29.7,71.9,7.8,19.3,0.4,0.54,273
+10886,Legence Bank,Eldorado,IL,2. $250M-$1B,643.0,3.2,28.8,69.0,10.1,-3.0,1.05,0.539,274
+18378,Security State Bank of Wanamingo,Wanamingo,MN,1. Under $250M,113.0,2.0,6.6,97.2,11.4,29.5,-0.16,0.539,275
+3821,The Farmers and Merchants National Bank of Nashville,Nashville,IL,2. $250M-$1B,270.0,4.8,22.7,75.6,10.1,-3.9,0.78,0.537,276
+16198,Mason City National Bank,Mason City,IL,1. Under $250M,91.0,3.0,57.7,41.8,12.1,9.2,0.11,0.537,277
+33005,FCB Banks,Collinsville,IL,3. $1B-$10B,2641.0,4.2,17.4,89.4,8.1,22.2,0.78,0.537,278
+5193,Pioneer Bank,Mapleton,MN,2. $250M-$1B,884.0,4.7,14.2,84.2,10.2,4.8,0.31,0.536,279
+9632,Fortress Bank,Peoria,IL,2. $250M-$1B,897.0,6.4,9.6,99.4,9.5,34.7,-0.16,0.535,280
+11746,Iroquois Farmers State Bank,Iroquois,IL,1. Under $250M,174.0,2.5,27.8,71.8,8.5,10.6,1.07,0.535,281
+8850,North Shore Bank of Commerce,Duluth,MN,2. $250M-$1B,599.0,4.9,9.1,90.7,8.3,39.8,0.16,0.534,282
+1100,Peoples State Bank of Plainview,Plainview,MN,2. $250M-$1B,429.0,4.9,22.9,75.0,6.7,22.7,0.63,0.533,283
+10960,Janesville State Bank,Janesville,MN,1. Under $250M,99.0,8.3,17.6,82.7,10.9,-2.1,0.23,0.533,284
+29657,"Great Midwest Bank, S.S.B.",Brookfield,WI,3. $1B-$10B,1061.0,1.3,5.9,150.6,16.1,9.1,0.36,0.533,285
+28925,Security Savings Bank,Monmouth,IL,1. Under $250M,241.0,2.7,29.4,71.6,11.3,-11.7,1.39,0.533,286
+16501,"First Bankers Trust Company, National Association",Quincy,IL,3. $1B-$10B,1224.0,7.8,36.1,59.8,7.1,5.0,0.79,0.532,287
+22334,One Community Bank,Oregon,WI,3. $1B-$10B,2628.0,2.0,9.9,106.7,12.7,41.5,-0.07,0.532,288
+10956,Northview Bank,Sandstone,MN,2. $250M-$1B,470.0,2.1,12.1,96.0,10.9,-0.7,1.14,0.532,289
+6186,Citizens State Bank of Loyal,Loyal,WI,2. $250M-$1B,312.0,6.0,29.2,71.9,10.2,0.9,0.62,0.531,290
+11716,Hartsburg State Bank,Hartsburg,IL,1. Under $250M,18.0,10.4,38.1,32.8,8.5,-18.0,0.91,0.531,291
+5186,First Farmers & Merchants National Bank,Luverne,MN,1. Under $250M,243.0,4.2,18.4,85.7,10.9,2.6,0.58,0.531,292
+57468,Community Bank Owatonna,Owatonna,MN,1. Under $250M,103.0,5.7,17.0,76.6,7.0,18.8,0.4,0.531,293
+58063,VisionBank,Saint Louis Park,MN,2. $250M-$1B,254.0,10.0,0.0,121.4,9.8,10.3,-0.7,0.53,294
+16394,Table Grove State Bank,Table Grove,IL,1. Under $250M,46.0,3.9,23.2,80.6,12.0,-19.0,1.12,0.53,294
+5150,The First National Bank of Gilbert,Gilbert,MN,1. Under $250M,86.0,8.7,7.6,91.2,7.1,30.8,-0.02,0.53,296
+8698,The Port Washington State Bank,Port Washington,WI,3. $1B-$10B,1010.0,5.7,22.1,70.0,7.2,5.7,0.75,0.529,297
+5087,The First National Bank of Bagley,Bagley,MN,1. Under $250M,129.0,11.6,17.6,71.6,6.9,11.9,-0.11,0.529,298
+9517,Cleveland State Bank,Cleveland,WI,1. Under $250M,246.0,6.6,23.2,76.6,8.1,29.9,0.34,0.528,299
+11667,Vermilion Valley Bank,Piper City,IL,1. Under $250M,198.0,2.4,38.0,71.0,15.7,8.9,0.35,0.526,300
+5223,The Citizens National Bank of Park Rapids,Park Rapids,MN,2. $250M-$1B,397.0,1.6,18.0,88.4,11.4,12.6,0.74,0.526,301
+34011,"Village Bank and Trust, National Association",Arlington Heights,IL,3. $1B-$10B,3626.0,1.8,17.7,93.7,10.0,29.4,0.93,0.525,302
+16276,"Constitution Bank, National Association",Hillsboro,IL,2. $250M-$1B,683.0,2.5,22.0,78.4,9.1,21.3,0.83,0.525,303
+5219,Community Resource Bank,Northfield,MN,2. $250M-$1B,556.0,2.4,18.6,86.9,11.5,43.0,0.17,0.525,304
+34717,"Town Bank, National Association",Hartland,WI,3. $1B-$10B,4709.0,1.9,18.4,91.7,10.3,23.0,0.87,0.524,305
+1913,Castle Rock Bank,Castle Rock,MN,2. $250M-$1B,294.0,3.0,51.7,51.3,13.9,-0.0,0.57,0.523,306
+28103,Collinsville Building and Loan Association,Collinsville,IL,1. Under $250M,118.0,9.5,18.8,99.7,29.3,-15.1,0.54,0.521,307
+35229,Southern Illinois Bank,Johnston City,IL,1. Under $250M,136.0,4.4,26.5,63.6,15.9,-19.3,0.47,0.521,308
+20296,Johnson Bank,Racine,WI,3. $1B-$10B,7068.0,3.0,15.2,94.2,12.2,7.6,0.59,0.521,308
+8205,Americana Community Bank,Sleepy Eye,MN,1. Under $250M,180.0,2.3,15.2,92.6,10.8,3.8,1.03,0.52,310
+5749,Foresight Bank,Winnebago,IL,3. $1B-$10B,1711.0,3.8,27.1,74.0,9.9,401.0,0.12,0.519,311
+15763,FIRST NATIONAL BANK OF NOKOMIS,Nokomis,IL,1. Under $250M,182.0,4.0,33.2,58.4,10.5,-6.8,1.07,0.519,312
+57061,Cornerstone National Bank & Trust Company,Palatine,IL,3. $1B-$10B,1008.0,7.3,13.1,87.8,10.3,-6.6,0.7,0.518,313
+3850,"First Community Bank, Xenia-Flora",Xenia,IL,1. Under $250M,56.0,5.2,34.7,64.6,10.2,-7.0,1.16,0.518,314
+931,Citizens State Bank of Milford,Milford,IL,1. Under $250M,57.0,8.4,38.3,42.7,8.0,-7.3,1.21,0.518,315
+10178,Produce State Bank,Hollandale,MN,1. Under $250M,107.0,4.1,37.0,62.6,11.1,-21.4,1.54,0.517,316
+5753,Fidelity Bank,Savanna,IL,1. Under $250M,199.0,1.8,17.6,88.4,7.3,53.6,1.61,0.517,317
+17513,The Fisher National Bank,Fisher,IL,2. $250M-$1B,376.0,2.3,16.2,86.6,8.9,67.9,0.68,0.517,318
+8867,Ultima Bank Minnesota,Winger,MN,2. $250M-$1B,334.0,4.2,0.0,112.2,10.6,48.2,-0.76,0.516,319
+1600,First Farmers & Merchants State Bank,Brownsdale,MN,1. Under $250M,96.0,4.1,20.5,81.5,10.6,2.9,0.74,0.515,320
+12513,Partners Bank of Wisconsin,Marshfield,WI,2. $250M-$1B,294.0,3.1,24.5,78.3,13.7,2.5,0.58,0.515,320
+29691,KeySavings Bank,Wisconsin Rapids,WI,1. Under $250M,129.0,4.1,30.5,78.8,7.4,34.3,1.25,0.515,322
+10169,Sherburne Bank,Becker,MN,2. $250M-$1B,351.0,1.9,10.8,95.2,8.7,25.7,1.09,0.515,323
+34171,Eagle Rock Bank,Rochester,MN,2. $250M-$1B,508.0,2.2,7.0,102.4,11.4,194.1,-0.0,0.514,324
+3842,First National Bank of Waterloo,Waterloo,IL,2. $250M-$1B,929.0,2.7,29.4,69.3,9.9,11.2,0.87,0.514,325
+10012,The Portage County Bank,Almond,WI,1. Under $250M,210.0,7.8,28.6,71.5,13.0,-5.2,0.4,0.513,326
+5117,The First National Bank of Coleraine,Coleraine,MN,1. Under $250M,112.0,16.1,42.3,39.4,5.9,1.3,0.69,0.513,327
+15046,The Peoples Community Bank,Mazomanie,WI,2. $250M-$1B,389.0,2.7,28.0,72.7,11.9,1.2,0.87,0.512,328
+8866,"Merchants Bank, National Association",Winona,MN,3. $1B-$10B,2882.0,5.8,16.7,81.5,11.9,-1.0,0.32,0.512,329
+11317,The Iuka State Bank,Salem,IL,1. Under $250M,133.0,5.4,8.9,94.1,9.6,0.7,0.88,0.512,330
+33708,International Bank of Chicago,Chicago,IL,2. $250M-$1B,983.0,9.9,13.3,85.2,11.6,1.0,-0.41,0.511,331
+6194,Citizens State Bank,Hudson,WI,2. $250M-$1B,488.0,6.5,9.7,96.4,9.7,34.6,0.06,0.511,332
+28924,First Federal Savings Bank,Ottawa,IL,2. $250M-$1B,422.0,5.5,18.0,91.6,10.8,-1.4,1.04,0.511,333
+913,The Northern Trust Company,Chicago,IL,4. $10B+,178566.0,32.9,34.3,29.5,6.7,-8.4,0.77,0.51,334
+5214,The First National Bank of Moose Lake,Moose Lake,MN,1. Under $250M,134.0,4.4,17.5,84.7,14.1,-2.5,0.51,0.51,334
+3691,Hometown National Bank,La Salle,IL,2. $250M-$1B,307.0,10.1,38.4,56.9,11.0,-9.3,0.59,0.51,334
+29809,First Savings Bank of Hegewisch,Chicago,IL,2. $250M-$1B,787.0,8.8,43.7,52.8,15.0,-3.9,0.0,0.51,337
+20268,Scale Bank,Edina,MN,2. $250M-$1B,627.0,1.8,8.8,119.9,18.6,-22.7,3.26,0.51,338
+31028,HomeTown  Bank,Carver,MN,2. $250M-$1B,692.0,2.1,17.7,82.4,7.8,26.8,1.25,0.51,338
+19008,Parkway Bank and Trust Company,Harwood Heights,IL,3. $1B-$10B,3655.0,12.5,5.7,104.8,11.2,2.0,-0.25,0.509,340
+15228,The Bank of Kaukauna,Kaukauna,WI,1. Under $250M,176.0,7.3,8.3,85.4,8.1,13.4,0.32,0.509,341
+9037,Mound City Bank,Platteville,WI,2. $250M-$1B,551.0,2.3,14.8,91.5,12.5,18.4,0.41,0.509,342
+12349,Community Bank of Cameron,Cameron,WI,1. Under $250M,227.0,5.5,20.5,78.3,8.8,26.2,0.47,0.508,343
+5357,First National Community Bank,New Richmond,WI,2. $250M-$1B,345.0,5.1,20.8,75.5,7.7,9.1,0.97,0.507,344
+18922,Tri City National Bank,Oak Creek,WI,3. $1B-$10B,1952.0,9.7,25.4,65.9,9.7,-7.7,0.73,0.506,345
+10077,Farmers State Bank of Emden,Emden,IL,1. Under $250M,38.0,0.9,57.9,46.9,29.8,-14.9,1.65,0.506,346
+11411,Rushford State Bank (Incorporated),Rushford,MN,1. Under $250M,115.0,15.7,21.5,55.2,8.3,8.8,-3.06,0.506,346
+8863,Woodland Bank,Deer River,MN,1. Under $250M,177.0,3.0,10.0,89.2,8.2,24.2,0.92,0.505,348
+9773,Security State Bank of Warroad,Warroad,MN,1. Under $250M,138.0,6.0,37.6,56.3,12.6,-1.8,0.44,0.505,349
+10976,Center National Bank,Litchfield,MN,1. Under $250M,243.0,8.7,23.8,72.6,9.8,-15.8,1.06,0.504,350
+23257,Community State Bank,Galva,IL,2. $250M-$1B,442.0,7.9,21.1,74.6,9.3,41.2,-0.3,0.504,351
+3702,First Bank of Manhattan,Manhattan,IL,2. $250M-$1B,266.0,12.3,29.7,62.7,9.7,-0.6,0.47,0.504,352
+16733,North Star Bank,Roseville,MN,2. $250M-$1B,379.0,11.2,23.2,71.3,9.6,3.2,0.27,0.504,353
+5141,The Miners National Bank of Eveleth,Eveleth,MN,1. Under $250M,97.0,12.8,15.0,76.4,9.8,-0.3,0.06,0.503,354
+10791,Community Bank,Winslow,IL,2. $250M-$1B,311.0,8.0,19.4,102.1,14.5,12.4,0.15,0.503,354
+10378,The Bank of New Glarus,New Glarus,WI,2. $250M-$1B,823.0,1.3,16.8,95.5,10.1,77.6,1.0,0.503,354
+29745,Marathon Bank,Wausau,WI,2. $250M-$1B,261.0,5.7,1.7,109.9,14.8,-4.2,0.39,0.502,357
+15229,First Business Bank,Madison,WI,3. $1B-$10B,4410.0,3.7,9.4,98.7,10.2,65.6,0.29,0.502,358
+28400,Westbury Bank,Waukesha,WI,2. $250M-$1B,772.0,11.7,12.4,77.9,8.4,-20.4,0.96,0.501,359
+9330,First State Bank of Le Center,Le Center,MN,1. Under $250M,110.0,5.8,19.3,83.3,10.9,-5.5,0.96,0.5,360
+11747,The Farmers State Bank and Trust Company,Jacksonville,IL,1. Under $250M,210.0,3.0,41.2,52.3,14.1,-25.9,1.4,0.5,361
+10384,Waumandee State Bank,Waumandee,WI,2. $250M-$1B,345.0,5.7,15.2,83.2,11.1,1.5,0.47,0.499,362
+57150,FDIC cert 57150,,IL,1. Under $250M,4.0,0.3,88.7,,95.0,,3.79,0.499,363
+9737,Midwest Bank,Detroit Lakes,MN,2. $250M-$1B,985.0,1.8,5.5,111.9,9.5,23.6,1.12,0.499,364
+18937,St. Martin National Bank,Saint Martin,MN,1. Under $250M,29.0,5.6,42.7,52.6,14.6,-19.8,0.82,0.499,365
+9523,Bristol Morgan Bank,Oakfield,WI,1. Under $250M,191.0,5.7,8.5,97.4,10.4,8.2,0.5,0.498,366
+34108,Pan American Bank & Trust,Melrose Park,IL,2. $250M-$1B,536.0,4.6,8.0,90.8,8.6,12.8,0.75,0.498,367
+27052,"St. Charles Bank & Trust Company, National Association",Saint Charles,IL,3. $1B-$10B,3686.0,3.4,17.8,87.4,10.0,78.5,0.52,0.498,368
+35131,Sauk Valley Bank & Trust Company,Sterling,IL,2. $250M-$1B,791.0,7.6,19.4,80.9,7.6,18.0,0.73,0.498,369
+8491,Scott State Bank,Bethany,IL,1. Under $250M,204.0,4.5,33.3,65.5,11.7,-6.4,1.01,0.498,370
+13809,Minnstar Bank National Association,Lake Crystal,MN,1. Under $250M,204.0,7.1,4.5,94.2,10.3,7.9,0.22,0.498,370
+10438,Raritan State Bank,Raritan,IL,2. $250M-$1B,254.0,3.5,17.2,84.1,11.3,2.1,0.82,0.497,372
+22263,American State Bank of Grygla,Grygla,MN,1. Under $250M,82.0,22.2,24.7,56.5,9.1,1.0,0.09,0.496,373
+34240,Wolf River Community Bank,Hortonville,WI,2. $250M-$1B,386.0,1.5,10.6,105.4,12.0,15.7,0.89,0.496,374
+58039,First Resource Bank,Lino Lakes,MN,3. $1B-$10B,1085.0,5.6,15.7,87.5,9.3,116.5,0.32,0.495,375
+22598,Flora Bank & Trust,Flora,IL,1. Under $250M,126.0,15.6,27.7,53.0,6.4,14.2,0.26,0.495,376
+28425,Central Federal Savings and Loan Association,Cicero,IL,1. Under $250M,195.0,11.4,14.4,79.7,9.8,2.0,0.24,0.494,377
+2477,Bank of Deerfield,Deerfield,WI,2. $250M-$1B,268.0,1.1,4.6,100.2,10.4,39.6,0.72,0.493,378
+10855,State Bank of Bement,Bement,IL,1. Under $250M,186.0,9.9,25.1,65.1,10.0,-6.8,0.68,0.493,378
+10168,First Farmers & Merchants Bank,Cannon Falls,MN,2. $250M-$1B,486.0,6.4,27.6,70.3,9.7,2.8,0.86,0.493,380
+10200,State Bank of Jeffers,Jeffers,MN,1. Under $250M,37.0,1.8,32.2,60.3,14.7,-16.0,2.2,0.492,381
+22874,Hickory Point Bank and Trust,Decatur,IL,2. $250M-$1B,718.0,5.1,28.3,69.0,11.0,-8.9,1.2,0.492,382
+3809,"Peoples National Bank , N.A.",Mount Vernon,IL,3. $1B-$10B,2084.0,4.1,4.1,98.6,8.6,22.5,0.77,0.491,383
+10845,The Clay City Banking Co.,Clay City,IL,2. $250M-$1B,253.0,2.7,21.0,70.5,9.3,18.8,0.79,0.49,384
+10965,Lake Region Bank,New London,MN,1. Under $250M,153.0,11.3,36.9,53.8,8.4,-7.3,1.39,0.49,385
+11299,"Farmers State Bank of Alto Pass, Ill.",Alto Pass,IL,2. $250M-$1B,342.0,2.6,6.6,93.9,9.9,2.0,1.48,0.49,386
+1049,First National Bank of Steeleville,Steeleville,IL,2. $250M-$1B,275.0,1.1,52.1,47.8,11.5,7.2,1.2,0.49,387
+57265,CCFBank National Association,Altoona,WI,3. $1B-$10B,1811.0,6.6,11.5,86.0,12.0,7.9,-0.23,0.489,388
+15092,Richland County Bank,Richland Center,WI,1. Under $250M,114.0,5.1,45.4,51.3,15.6,-7.1,0.7,0.489,388
+5296,"Associated Bank, National Association",Green Bay,WI,4. $10B+,51757.0,3.5,19.1,90.1,10.4,35.2,0.72,0.489,390
+27589,"Lake Forest Bank & Trust Company, National Association",Lake Forest,IL,3. $1B-$10B,9251.0,8.4,11.8,94.2,9.5,6.0,0.72,0.488,391
+17162,Dairy State Bank,Rice Lake,WI,2. $250M-$1B,730.0,7.1,35.6,62.4,11.3,-1.0,0.68,0.488,392
+5131,Western National Bank,Duluth,MN,1. Under $250M,136.0,8.9,11.8,85.4,10.6,-2.3,0.49,0.488,393
+10980,ESB Bank,Caledonia,MN,1. Under $250M,209.0,10.6,7.1,90.7,9.1,33.5,-0.24,0.488,393
+10174,Farmers State Bank of Underwood,Underwood,MN,1. Under $250M,114.0,8.9,11.7,81.5,7.9,10.3,0.53,0.487,395
+10202,Lowry State Bank,Lowry,MN,1. Under $250M,84.0,5.4,0.6,109.6,9.8,21.2,0.47,0.487,395
+57405,FDIC cert 57405,,MN,1. Under $250M,18.0,1.8,75.7,,93.9,,1.97,0.487,397
+26689,Bank of Alma,Alma,WI,2. $250M-$1B,340.0,11.1,28.2,119.5,50.7,3.2,0.69,0.487,397
+10871,First State Bank of Beecher City,Beecher City,IL,1. Under $250M,112.0,2.7,17.2,87.9,16.0,-0.2,0.93,0.486,399
+57701,"Beverly Bank & Trust Company, National Association",Chicago,IL,3. $1B-$10B,2692.0,4.7,14.9,90.4,9.9,24.6,0.63,0.486,400
+3732,Farmers National Bank,Prophetstown,IL,2. $250M-$1B,896.0,4.8,32.2,76.9,14.3,2.5,0.7,0.486,401
+12706,State Bank,Waterloo,IL,2. $250M-$1B,296.0,7.2,17.8,76.7,7.7,6.8,0.97,0.486,402
+15091,Lake Ridge Bank,Middleton,WI,3. $1B-$10B,3353.0,4.8,14.4,87.0,10.5,87.8,0.02,0.486,403
+13983,The Granville National Bank,Granville,IL,1. Under $250M,118.0,4.2,48.4,50.8,10.8,1.6,1.01,0.485,404
+3805,Kinmundy Bank,Kinmundy,IL,1. Under $250M,80.0,1.5,24.0,73.1,13.6,18.0,0.53,0.485,404
+1604,Security Bank USA,Bemidji,MN,2. $250M-$1B,264.0,5.6,17.5,80.6,9.1,16.6,0.7,0.485,406
+3661,Union National Bank and Trust Company of Elgin,Elgin,IL,2. $250M-$1B,422.0,13.5,3.9,91.5,9.7,7.7,-0.04,0.485,407
+20624,Byline Bank,Chicago,IL,3. $1B-$10B,9909.0,2.0,16.4,94.3,14.1,38.2,0.51,0.483,408
+3807,The First National Bank of Litchfield,Litchfield,IL,1. Under $250M,150.0,6.3,16.1,84.4,10.8,3.5,0.6,0.483,409
+3603,Old Second National Bank,Aurora,IL,3. $1B-$10B,6861.0,2.1,15.2,94.7,13.5,-1.7,2.35,0.483,410
+8853,Glenwood State Bank (Incorporated),Glenwood,MN,2. $250M-$1B,545.0,6.8,0.6,103.1,10.3,12.8,0.3,0.481,411
+12444,State Bank of Cold Spring,Cold Spring,MN,1. Under $250M,82.0,12.3,28.0,63.9,9.4,-22.8,1.29,0.481,412
+10380,Oostburg State Bank,Oostburg,WI,2. $250M-$1B,440.0,2.8,19.9,81.6,10.8,25.0,0.66,0.48,413
+16958,Minnwest Bank,Redwood Falls,MN,3. $1B-$10B,2941.0,4.1,11.2,90.3,11.5,3.6,0.7,0.48,414
+8857,Grove Bank,Grove City,MN,1. Under $250M,56.0,1.6,20.9,90.2,12.5,24.5,1.01,0.48,415
+5142,The First National Bank of Fairfax,Fairfax,MN,1. Under $250M,36.0,9.3,61.5,42.8,38.2,-13.7,0.44,0.479,416
+25883,First Eagle  Bank,Chicago,IL,2. $250M-$1B,650.0,6.4,19.7,96.7,20.4,3.7,0.58,0.478,417
+1413,Perennial Bank,Darwin,MN,1. Under $250M,158.0,18.1,38.6,44.6,8.0,-3.2,0.99,0.478,418
+1047,Bank & Trust Company,Litchfield,IL,2. $250M-$1B,641.0,2.8,28.4,78.9,10.7,40.3,0.86,0.478,419
+19689,State Bank of Whittington,Benton,IL,1. Under $250M,180.0,3.8,19.9,75.3,10.6,1.2,1.02,0.477,420
+14857,State Street Bank and Trust Company,Quincy,IL,2. $250M-$1B,357.0,3.5,14.3,88.8,9.4,11.0,1.27,0.477,421
+5280,"WNB FINANCIAL, N.A.",Winona,MN,2. $250M-$1B,584.0,11.7,21.8,67.8,10.3,-0.6,0.36,0.477,421
+34073,"Libertyville Bank & Trust Company, National Association",Libertyville,IL,3. $1B-$10B,3339.0,4.2,19.4,85.8,8.5,40.5,1.05,0.476,423
+57103,"Schaumburg Bank & Trust Company, National Association",Schaumburg,IL,3. $1B-$10B,2560.0,3.7,20.7,83.8,9.3,50.9,0.92,0.476,423
+58314,"Old Plank Trail Community Bank, National Association",New Lenox,IL,3. $1B-$10B,3532.0,5.3,20.7,79.8,8.3,54.1,0.72,0.476,425
+30422,First Federal Bank of Wisconsin,Waukesha,WI,2. $250M-$1B,286.0,4.0,9.9,108.2,22.1,-23.9,1.59,0.476,425
+10437,First State Bank of Olmsted,Olmsted,IL,1. Under $250M,78.0,4.9,26.0,74.7,12.4,9.4,0.47,0.476,427
+14567,First National Bank in Olney,Olney,IL,2. $250M-$1B,469.0,8.2,38.4,54.9,10.3,4.8,0.61,0.476,428
+12386,State Bank of Toulon,Toulon,IL,2. $250M-$1B,343.0,6.5,22.4,73.9,9.7,13.6,0.58,0.475,429
+12815,"Home State Bank, National Association",Crystal Lake,IL,2. $250M-$1B,776.0,6.7,21.9,74.5,10.6,-4.6,1.0,0.475,430
+10741,Independence State Bank,Independence,WI,1. Under $250M,84.0,5.2,14.4,89.7,10.3,0.1,1.3,0.475,431
+5180,The First National Bank of Le Center,Lonsdale,MN,1. Under $250M,178.0,8.7,10.5,92.9,9.1,10.0,0.7,0.474,432
+11669,First State Bank of Forrest,Forrest,IL,2. $250M-$1B,328.0,8.6,5.0,97.6,8.9,18.3,0.49,0.474,433
+12365,The First National Bank of Allendale,Allendale,IL,2. $250M-$1B,421.0,8.5,19.7,75.6,9.2,18.0,0.41,0.474,434
+13902,Farmers State Bank of Medora,Medora,IL,1. Under $250M,20.0,12.0,44.9,43.0,11.5,-25.9,0.84,0.473,435
+12322,Chippewa Valley Bank,Hayward,WI,2. $250M-$1B,736.0,7.1,16.8,94.7,8.8,10.9,1.53,0.473,436
+16344,The State Bank of Pearl City,Pearl City,IL,1. Under $250M,73.0,28.6,26.2,48.4,10.1,-3.6,0.14,0.473,437
+10831,"The First Trust and Savings Bank of Watseka, Illinois",Watseka,IL,2. $250M-$1B,337.0,3.2,49.7,53.2,14.9,-4.0,1.19,0.472,438
+11722,"The Peoples State Bank of Newton, Illinois",Newton,IL,2. $250M-$1B,737.0,7.0,21.2,85.5,11.8,10.3,0.51,0.471,439
+925,The State Bank of Geneva,Geneva,IL,1. Under $250M,116.0,11.1,17.2,77.1,11.1,1.0,0.21,0.471,440
+1399,Frandsen Bank & Trust,Lonsdale,MN,3. $1B-$10B,3657.0,3.8,20.3,79.5,11.8,12.4,0.6,0.47,441
+3612,MidAmerica National Bank,Canton,IL,2. $250M-$1B,685.0,10.1,20.3,71.8,9.7,17.4,0.07,0.47,442
+15760,Citizens National Bank of Albion,Albion,IL,2. $250M-$1B,349.0,3.3,27.0,78.5,17.3,-5.5,1.46,0.47,442
+11732,Bank of Farmington,Farmington,IL,1. Under $250M,240.0,12.1,13.7,77.4,9.6,7.6,0.15,0.469,444
+9733,Vantage Bank,Kent,MN,1. Under $250M,85.0,2.1,0.1,104.0,8.2,30.1,1.86,0.469,445
+10160,VersaBank USA National Association,Holdingford,MN,2. $250M-$1B,912.0,6.5,28.2,85.4,20.6,782.8,-0.7,0.469,445
+28302,Mutual Federal Bank,Chicago,IL,1. Under $250M,97.0,10.8,0.0,129.8,16.5,-13.7,0.46,0.469,445
+12327,Bank of Mauston,Mauston,WI,2. $250M-$1B,427.0,7.8,33.6,66.1,13.4,3.0,0.41,0.468,448
+58158,"SmartBiz Bank, National Association",Northbrook,IL,1. Under $250M,201.0,0.8,1.9,85.4,14.1,16.1,0.3,0.467,449
+10872,Chesterfield State Bank,Chesterfield,IL,1. Under $250M,22.0,33.7,2.7,67.3,8.1,-9.4,0.25,0.467,450
+9354,Farmers State Bank of Hoffman,Hoffman,MN,1. Under $250M,37.0,12.2,29.3,47.2,11.0,-0.8,0.24,0.467,450
+22180,United Bankers' Bank,Richfield,MN,3. $1B-$10B,1051.0,10.1,8.6,120.6,14.0,-35.2,1.05,0.465,452
+1409,Kensington Bank,Kensington,MN,2. $250M-$1B,447.0,4.2,13.8,90.7,10.0,21.4,0.89,0.465,453
+3705,"First Mid Bank & Trust, National Association",Mattoon,IL,3. $1B-$10B,9143.0,3.3,14.1,89.7,11.8,38.1,0.42,0.465,454
+16840,River Falls State Bank,River Falls,WI,1. Under $250M,143.0,5.6,14.4,80.5,9.9,8.8,0.69,0.465,455
+19333,Republic Bank of Chicago,Oak Brook,IL,3. $1B-$10B,2611.0,10.9,21.4,73.2,12.3,-3.4,0.37,0.465,455
+5744,"State Bank of the Lakes, National Association",Antioch,IL,3. $1B-$10B,2812.0,3.6,17.1,87.3,10.1,57.2,0.71,0.464,457
+13033,The Farmers State Bank of Waupaca,Waupaca,WI,2. $250M-$1B,279.0,8.0,22.3,70.0,10.8,4.5,0.43,0.463,458
+5107,First Security Bank - Canby,Canby,MN,1. Under $250M,85.0,18.1,33.7,51.8,14.5,-7.4,0.1,0.463,458
+10821,Clay County State Bank,Louisville,IL,1. Under $250M,104.0,12.1,41.0,51.1,11.5,-15.0,0.88,0.462,460
+13055,Citizens Bank,Mukwonago,WI,3. $1B-$10B,1167.0,5.0,26.9,75.3,13.1,8.0,0.61,0.461,461
+10044,National Exchange Bank and Trust,Fond Du Lac,WI,3. $1B-$10B,2891.0,2.0,36.8,73.1,19.8,2.6,1.31,0.461,462
+8858,State Bank of Chandler,Chandler,MN,1. Under $250M,69.0,13.8,14.3,77.7,11.3,0.8,0.02,0.46,463
+10809,First State Bank of Van Orin,Van Orin,IL,1. Under $250M,40.0,32.5,32.1,33.4,10.6,-20.6,0.6,0.46,464
+3846,Community First Bank of the Heartland,Mount Vernon,IL,2. $250M-$1B,267.0,4.6,17.7,80.0,10.5,1.8,1.15,0.459,465
+3614,Casey State Bank,Casey,IL,2. $250M-$1B,497.0,3.3,12.7,86.8,10.4,13.4,0.93,0.459,466
+3837,The First National Bank of Sparta,Sparta,IL,1. Under $250M,115.0,6.1,43.0,48.7,11.1,9.1,0.59,0.459,467
+29399,GN Bank,Chicago,IL,1. Under $250M,60.0,6.0,46.3,49.1,15.2,-31.9,1.24,0.458,468
+58536,Think Mutual Bank,Rochester,MN,3. $1B-$10B,2229.0,11.7,29.0,64.8,15.4,-5.1,0.34,0.458,469
+35393,United Trust Bank,Palos Heights,IL,1. Under $250M,178.0,13.3,0.0,115.7,9.9,34.4,-0.12,0.457,470
+22434,"BankChampaign, National Association",Champaign,IL,1. Under $250M,243.0,8.9,8.2,100.2,12.0,-13.4,1.07,0.457,471
+10989,Lake Central Bank,Annandale,MN,2. $250M-$1B,291.0,1.4,27.8,71.4,10.5,32.6,1.3,0.456,472
+58348,Millennium Bank,Des Plaines,IL,2. $250M-$1B,844.0,10.5,0.1,94.8,9.4,157.3,-0.61,0.456,473
+27362,Prairie State Bank and Trust,Springfield,IL,2. $250M-$1B,840.0,7.2,25.0,74.9,12.1,-6.6,1.06,0.456,474
+18566,Peoples Bank of Kankakee County,Bourbonnais,IL,2. $250M-$1B,376.0,13.8,35.8,51.3,5.8,9.4,0.99,0.455,475
+28747,Hoyne Savings Bank,Chicago,IL,2. $250M-$1B,480.0,5.8,26.4,81.4,25.6,-19.2,1.81,0.455,476
+19506,Bank of Springfield,Springfield,IL,3. $1B-$10B,2000.0,5.8,4.9,99.9,9.0,28.1,0.8,0.455,476
+34395,"Barrington Bank & Trust Company, National Association",Barrington,IL,3. $1B-$10B,5166.0,5.6,9.5,93.6,10.2,40.1,0.47,0.453,478
+27556,Burling Bank,Chicago,IL,1. Under $250M,214.0,4.0,8.4,96.4,14.8,-4.6,1.11,0.452,479
+16635,Luminate Bank,Minneapolis,MN,2. $250M-$1B,555.0,10.3,0.0,108.8,9.8,247.3,-0.15,0.451,480
+3799,The Bradford National Bank of Greenville,Greenville,IL,2. $250M-$1B,723.0,8.4,42.4,49.6,9.3,48.8,0.46,0.451,481
+14316,Conservation First Bank,Benton,WI,1. Under $250M,127.0,3.6,7.1,108.0,13.5,44.6,0.35,0.45,482
+15324,Security Bank & Trust Company,Glencoe,MN,3. $1B-$10B,1329.0,3.1,30.1,71.3,9.4,80.2,1.17,0.45,483
+10471,Camp Grove State Bank,Camp Grove,IL,1. Under $250M,53.0,5.7,54.3,46.0,11.5,-1.8,1.2,0.449,484
+16585,Vermont State Bank,Vermont,IL,1. Under $250M,31.0,20.5,24.3,64.2,27.6,-13.4,0.05,0.448,485
+28401,Eureka Savings Bank,La Salle,IL,2. $250M-$1B,436.0,8.3,27.7,83.7,20.8,-3.6,0.96,0.448,485
+34900,Preferred Bank,Casey,IL,1. Under $250M,73.0,11.3,17.1,69.3,7.6,10.2,0.65,0.448,487
+10803,Dewey Bank,Dewey,IL,1. Under $250M,30.0,6.0,15.0,86.2,13.1,-13.8,1.35,0.448,488
+57754,Providence Bank & Trust,South Holland,IL,3. $1B-$10B,1559.0,14.9,11.7,79.5,12.5,-3.3,0.05,0.448,489
+11324,Farmers and Merchants State Bank of Bushnell,Bushnell,IL,1. Under $250M,86.0,15.1,37.3,48.1,10.1,-14.4,1.18,0.448,489
+22536,First Secure Bank and Trust Co.,Palos Hills,IL,2. $250M-$1B,396.0,16.8,5.0,94.7,10.3,2.3,0.45,0.447,491
+5722,Philo Exchange Bank,Philo,IL,1. Under $250M,157.0,11.1,27.0,67.6,9.9,-2.3,1.08,0.447,492
+34526,Prairie Community Bank,Marengo,IL,1. Under $250M,188.0,6.6,14.6,77.5,8.2,12.6,0.96,0.446,493
+27767,Union Federal Savings and Loan Association,Kewanee,IL,1. Under $250M,146.0,15.7,3.7,90.8,16.3,-13.2,0.2,0.446,494
+10015,Security Bank,New Auburn,WI,2. $250M-$1B,254.0,6.1,1.6,104.1,11.6,61.5,-0.12,0.446,495
+26755,"Minnesota First Credit and Savings, Incorporated",Rochester,MN,1. Under $250M,30.0,7.6,0.0,106.4,14.2,21.5,-1.29,0.445,496
+33849,"Hinsdale Bank & Trust Company, National Association",Hinsdale,IL,3. $1B-$10B,6801.0,5.3,16.0,89.4,10.1,44.0,0.73,0.444,497
+21486,Crossroads Bank,Effingham,IL,1. Under $250M,235.0,12.3,23.9,71.9,14.1,1.5,0.16,0.443,498
+1931,New Market Bank,Elko New Market,MN,1. Under $250M,196.0,12.6,23.8,65.6,8.7,-3.8,1.31,0.443,499
+26891,Liberty Bank Minnesota,Saint Cloud,MN,2. $250M-$1B,290.0,15.6,30.7,51.7,9.3,-5.8,1.18,0.442,500
+57093,Northwestern Mutual Wealth Management,Milwaukee,WI,2. $250M-$1B,558.0,0.0,93.8,0.0,67.3,0.0,2.81,0.442,501
+33803,"Wheaton Bank & Trust, National Association",Wheaton,IL,3. $1B-$10B,4791.0,8.3,20.7,77.6,8.8,59.4,0.61,0.442,501
+13025,Farmers Savings Bank,Mineral Point,WI,2. $250M-$1B,461.0,22.1,26.4,56.6,10.8,2.3,0.16,0.44,503
+9631,Alliance Community Bank,Petersburg,IL,2. $250M-$1B,414.0,11.4,22.9,66.7,8.4,5.9,0.95,0.439,504
+34799,Thrivent Trust Company,Appleton,WI,1. Under $250M,15.0,0.8,93.0,0.0,81.2,0.0,3.41,0.438,505
+16752,National Bank of St. Anne,St. Anne,IL,1. Under $250M,143.0,4.5,4.6,95.2,10.4,7.6,1.05,0.438,506
+5198,The First National Bank of Milaca,Milaca,MN,2. $250M-$1B,293.0,6.5,24.2,75.5,10.2,3.3,1.33,0.438,507
+8842,Grand Marais State Bank,Grand Marais,MN,1. Under $250M,207.0,6.2,28.9,68.4,8.1,48.6,1.13,0.434,508
+35333,Oak Bank,Fitchburg,WI,2. $250M-$1B,486.0,6.8,11.9,89.3,10.8,6.2,0.89,0.434,509
+9746,"Northwestern Bank, National Association",Dilworth,MN,1. Under $250M,165.0,7.9,13.0,86.6,11.4,-4.8,1.16,0.433,510
+11750,Bank of Kampsville,Kampsville,IL,1. Under $250M,134.0,4.9,50.1,42.3,17.1,2.1,0.73,0.433,511
+8546,Sentry Bank,Saint Joseph,MN,2. $250M-$1B,415.0,6.4,15.2,83.8,8.9,44.9,0.85,0.431,512
+57785,Lakeview Bank,Lakeville,MN,1. Under $250M,218.0,16.3,12.3,76.1,7.9,33.9,0.25,0.43,513
+14914,Collins State Bank,Collins,WI,2. $250M-$1B,301.0,1.9,7.2,98.4,9.5,58.9,2.74,0.43,514
+12121,Buckley State Bank,Buckley,IL,1. Under $250M,49.0,4.9,18.1,74.0,12.9,-17.4,2.25,0.429,515
+11680,Farmers State Bank of Western Illinois,Alpha,IL,1. Under $250M,167.0,16.3,35.0,51.0,11.6,-12.6,0.9,0.429,515
+5232,The First National Bank of Proctor,Proctor,MN,1. Under $250M,34.0,16.0,37.0,44.4,8.4,5.9,0.97,0.429,515
+19573,Lakeside Bank,Chicago,IL,3. $1B-$10B,2850.0,8.2,6.4,93.4,10.7,17.3,0.47,0.428,518
+30516,Crossbridge Community Bank,Tomahawk,WI,1. Under $250M,217.0,3.1,7.6,96.4,12.8,4.2,1.43,0.424,519
+10214,Vermillion State Bank,Vermillion,MN,2. $250M-$1B,931.0,7.4,45.9,51.7,13.1,9.3,0.6,0.424,520
+33935,"Wintrust Bank, National Association",Chicago,IL,3. $1B-$10B,9568.0,6.2,5.9,95.1,11.6,-2.0,1.25,0.423,521
+11623,Bank Cmg,Madison,WI,3. $1B-$10B,1058.0,13.1,3.3,83.5,9.0,86.1,-0.39,0.423,522
+3601,The Atlanta National Bank,Atlanta,IL,1. Under $250M,81.0,12.4,41.0,50.7,10.7,4.8,0.71,0.423,523
+8541,State Bank of Fairmont,Fairmont,MN,1. Under $250M,154.0,15.3,13.2,75.1,9.6,15.2,0.17,0.422,524
+10571,Farmers and Merchants State Bank of Alpha,Alpha,MN,1. Under $250M,47.0,13.6,11.7,73.2,11.1,-6.0,0.48,0.422,525
+34393,1st Equity Bank,Skokie,IL,1. Under $250M,130.0,19.0,0.1,110.4,16.6,-16.4,0.63,0.422,526
+10883,Eagle Valley Bank,Griggsville,IL,1. Under $250M,230.0,2.0,12.1,93.3,10.3,247.4,1.45,0.422,527
+3698,First Security Bank,Mackinaw,IL,1. Under $250M,151.0,1.8,11.9,97.1,11.2,30.4,3.31,0.421,528
+12325,Bank of Cashton,Cashton,WI,1. Under $250M,146.0,8.5,16.3,77.5,10.4,15.7,0.5,0.421,528
+1513,Citizens State Bank of La Crosse,La Crosse,WI,2. $250M-$1B,649.0,13.2,0.1,105.0,13.1,15.4,-0.14,0.417,530
+9727,Concorde Bank,Blomkest,MN,1. Under $250M,88.0,21.6,3.7,81.5,9.9,1.6,0.35,0.417,531
+33204,Premier Bank Minnesota,Hastings,MN,2. $250M-$1B,691.0,9.1,8.8,86.9,9.6,13.1,0.74,0.417,532
+57082,"Northbrook Bank and Trust Company, National Association",Northbrook,IL,3. $1B-$10B,6366.0,13.9,13.7,82.7,8.3,40.8,0.56,0.417,532
+15443,Lake Elmo Bank,Lake Elmo,MN,2. $250M-$1B,530.0,8.8,7.8,91.3,11.4,-6.6,1.26,0.416,534
+30357,Streator Home Savings Bank,Streator,IL,1. Under $250M,137.0,9.6,57.1,37.3,21.0,-12.5,0.95,0.416,535
+3599,The First National Bank of Arenzville,Arenzville,IL,1. Under $250M,159.0,10.4,15.9,78.1,8.4,20.0,0.85,0.416,535
+15242,Northern State Bank,Ashland,WI,2. $250M-$1B,331.0,11.3,35.2,52.1,10.0,-1.7,1.47,0.416,537
+12402,Exchange State Bank,Lanark,IL,1. Under $250M,113.0,10.9,31.6,62.2,9.3,11.0,1.03,0.416,538
+18719,Grand Timber Bank,Mcgregor,MN,1. Under $250M,65.0,2.2,4.8,102.0,12.7,6.3,5.5,0.416,539
+9036,Security State Bank,Iron River,WI,1. Under $250M,136.0,4.7,21.2,85.6,20.9,-1.8,2.5,0.415,540
+10159,First State Bank and Trust,Bayport,MN,2. $250M-$1B,499.0,12.2,17.3,71.6,8.1,30.5,0.6,0.414,541
+5197,COMMUNITY FIRST BANK,Menahga,MN,1. Under $250M,126.0,8.3,29.6,60.5,12.6,5.1,0.64,0.414,541
+11302,First State Bank of St. Peter,Saint Peter,IL,1. Under $250M,30.0,7.6,65.5,30.8,17.5,-26.8,1.86,0.414,543
+13054,"Park Bank, National Association",Holmen,WI,1. Under $250M,76.0,8.6,49.5,39.9,14.1,4.4,0.59,0.413,544
+13030,Oakwood Bank,Pigeon Falls,WI,1. Under $250M,156.0,12.5,1.1,102.3,10.8,23.5,0.24,0.413,544
+9336,"Battle Bank, National Association",Upsala,MN,1. Under $250M,181.0,6.3,61.3,11.0,37.0,79.2,-0.85,0.413,546
+12788,Baraboo State Bank,Baraboo,WI,2. $250M-$1B,570.0,8.4,35.5,60.5,11.6,3.9,0.93,0.412,547
+1786,Longview Bank,Ogden,IL,2. $250M-$1B,732.0,6.0,7.1,92.6,8.0,151.6,1.1,0.412,548
+5270,"Keen Bank, National Association",Waseca,MN,1. Under $250M,201.0,9.2,12.1,80.9,8.3,8.5,1.33,0.411,549
+30152,Milford Building and Loan Association,Milford,IL,1. Under $250M,28.0,32.3,0.0,75.4,12.0,-15.4,0.08,0.411,550
+10162,First State Bank Minnesota,Le Roy,MN,1. Under $250M,106.0,5.7,6.6,92.7,11.4,1.7,1.23,0.41,551
+20369,Heartland Bank and Trust Company,Bloomington,IL,3. $1B-$10B,6722.0,2.0,22.8,81.3,13.1,50.5,1.1,0.41,552
+12383,Carrollton Bank,Carrollton,IL,3. $1B-$10B,3881.0,14.2,7.0,82.5,7.8,21.7,0.62,0.409,553
+11731,Fairview State Banking Company,Fairview,IL,1. Under $250M,41.0,11.7,25.4,66.4,13.7,6.1,0.32,0.408,554
+10820,State Bank of Industry,Industry,IL,1. Under $250M,64.0,13.5,25.2,68.0,13.1,6.7,0.29,0.408,555
+5337,The First National Bank of Bangor,Bangor,WI,2. $250M-$1B,364.0,5.3,7.9,135.3,31.4,1.1,1.22,0.406,556
+20454,Citizens Bank of Edinburg,Edinburg,IL,1. Under $250M,29.0,37.5,29.8,32.7,11.4,-17.3,0.78,0.406,557
+10991,First State Bank of Bigfork,Bigfork,MN,1. Under $250M,117.0,16.0,13.6,78.8,11.3,17.7,-0.13,0.405,558
+58303,"Ameriprise Bank, FSB",Minneapolis,MN,4. $10B+,25481.0,9.7,78.9,10.9,5.8,28.8,3.21,0.405,559
+10473,Ipava State Bank,Lewistown,IL,1. Under $250M,222.0,12.6,22.0,70.4,8.9,10.8,0.97,0.405,560
+10858,Anderson State Bank,Oneida,IL,1. Under $250M,109.0,8.7,34.2,51.0,16.9,-5.0,0.84,0.403,561
+10799,First State Bank of Campbell Hill,Campbell Hill,IL,1. Under $250M,160.0,7.6,21.4,77.5,13.3,-1.3,1.19,0.403,562
+19459,United Community Bank,Chatham,IL,3. $1B-$10B,4129.0,10.9,21.5,73.5,10.4,15.8,0.65,0.403,563
+10446,"Frederick Community Bank, The",Paxton,IL,1. Under $250M,196.0,9.8,38.5,54.1,10.4,1.4,1.71,0.403,564
+21714,Premier Bank,Maplewood,MN,3. $1B-$10B,1184.0,9.0,12.8,84.1,9.6,10.9,1.04,0.403,564
+17241,North Central Bank,Hennepin,IL,1. Under $250M,166.0,12.0,29.1,58.5,11.9,7.9,0.5,0.403,564
+3749,The First National Bank in Tremont,Tremont,IL,1. Under $250M,188.0,7.1,20.6,74.6,10.0,17.8,0.99,0.402,567
+3762,Great Rivers Bank,Barry,IL,1. Under $250M,195.0,5.1,9.0,95.1,11.4,14.7,1.07,0.402,567
+10860,Murphy-Wall State Bank and Trust Company,Pinckneyville,IL,1. Under $250M,206.0,7.6,20.7,74.1,10.3,17.8,0.9,0.399,569
+17230,Albank National Association,Chicago,IL,2. $250M-$1B,722.0,17.0,6.1,91.9,17.2,-6.7,0.57,0.399,570
+58597,PeopleFirst Bank,Joliet,IL,2. $250M-$1B,266.0,17.0,8.1,86.5,11.9,11.7,0.07,0.396,571
+3720,First National Bank of Pana,Pana,IL,2. $250M-$1B,395.0,10.8,11.5,82.6,10.5,39.1,0.24,0.395,572
+22811,Brickyard Bank,Lincolnwood,IL,1. Under $250M,159.0,11.3,11.1,96.1,16.3,-25.0,2.29,0.395,573
+19589,Northern State Bank of Virginia,Virginia,MN,1. Under $250M,102.0,8.4,13.1,79.2,10.2,7.3,0.95,0.395,574
+11307,Farmers State Bank,Pittsfield,IL,2. $250M-$1B,340.0,8.4,11.3,89.0,15.2,-4.3,1.09,0.393,575
+29676,"Paper City Savings Bank, S.A.",Wisconsin Rapids,WI,1. Under $250M,208.0,6.2,3.4,105.5,16.1,-6.0,2.07,0.392,576
+17122,Lake Country Community Bank,Morristown,MN,1. Under $250M,32.0,16.9,21.1,60.7,10.0,-17.7,2.31,0.391,577
+8695,Bank of Lake Mills,Lake Mills,WI,2. $250M-$1B,534.0,2.4,7.1,106.3,10.7,58.1,3.47,0.391,577
+19105,Peoples Bank of Macon,Macon,IL,1. Under $250M,23.0,28.8,41.8,32.7,13.6,-22.2,1.01,0.391,579
+5110,Western National Bank,Cass Lake,MN,1. Under $250M,37.0,14.6,40.2,43.5,10.5,-5.1,2.72,0.39,580
+5286,Fortifi Bank,Berlin,WI,2. $250M-$1B,750.0,12.1,10.3,90.4,12.0,15.9,0.42,0.39,581
+5095,Star Bank,Maple Lake,MN,2. $250M-$1B,446.0,9.3,7.2,91.9,9.9,8.7,1.18,0.389,582
+34052,Bay Bank,Green Bay,WI,2. $250M-$1B,316.0,8.6,44.7,49.6,9.9,35.8,0.95,0.389,583
+14660,Bank of Prairie du Sac,Prairie Du Sac,WI,2. $250M-$1B,745.0,14.4,30.9,60.2,13.0,23.1,0.11,0.387,584
+9035,Headwaters State Bank,Land O' Lakes,WI,1. Under $250M,122.0,10.7,17.2,77.5,15.8,21.6,-0.02,0.387,585
+35412,American Community Bank & Trust,Woodstock,IL,3. $1B-$10B,1178.0,10.8,19.2,77.7,10.2,19.5,0.79,0.387,586
+35602,Country Trust Bank,Bloomington,IL,1. Under $250M,42.0,0.0,64.6,0.0,85.6,17.4,2.11,0.384,587
+10469,Farmers & Merchants Bank of Hutsonville,Hutsonville,IL,1. Under $250M,52.0,8.8,11.5,89.6,18.8,-7.7,1.28,0.383,588
+12331,State Bank of Chilton,Chilton,WI,2. $250M-$1B,517.0,6.3,6.4,98.8,12.7,15.1,0.9,0.383,589
+10075,Peoples State Bank of Colfax,Colfax,IL,1. Under $250M,50.0,31.2,27.0,45.7,11.0,6.6,0.37,0.382,590
+10844,Buena Vista National Bank,Chester,IL,2. $250M-$1B,344.0,4.7,22.4,77.9,10.8,30.2,1.34,0.381,591
+11708,Teutopolis State Bank,Teutopolis,IL,2. $250M-$1B,359.0,7.4,38.9,58.4,13.5,6.2,1.12,0.379,592
+10962,Grand Rapids State Bank,Grand Rapids,MN,2. $250M-$1B,261.0,20.5,19.9,60.1,9.2,-5.1,2.08,0.378,593
+58165,Belmont Bank & Trust Company,Chicago,IL,3. $1B-$10B,1050.0,12.6,14.4,80.3,10.8,12.9,0.61,0.378,594
+8845,Farmers and Merchants State Bank of Appleton,Appleton,MN,1. Under $250M,62.0,8.4,5.1,92.9,13.0,-6.4,1.87,0.377,595
+27910,"Central Savings, f.s.b.",Chicago,IL,1. Under $250M,112.0,11.9,0.0,118.3,26.6,-1.1,0.75,0.377,595
+10988,Stearns Bank National Association,Saint Cloud,MN,3. $1B-$10B,3274.0,6.9,3.5,114.8,16.3,39.6,0.42,0.376,597
+29645,"First Federal Savings and Loan Association of Central Illinois, S.B.",Shelbyville,IL,1. Under $250M,235.0,6.0,16.4,82.4,11.0,20.2,1.08,0.376,598
+11236,Horicon Bank,Horicon,WI,3. $1B-$10B,1653.0,8.6,5.1,95.5,10.3,24.9,0.9,0.376,599
+10567,United Minnesota Bank,New London,MN,1. Under $250M,57.0,13.4,5.5,85.0,7.5,10.5,1.49,0.376,600
+28679,North Shore Bank,Brookfield,WI,3. $1B-$10B,2609.0,7.7,8.8,94.5,15.3,1.0,1.16,0.375,601
+15146,Great North Bank,Florence,WI,1. Under $250M,233.0,3.7,17.0,88.2,14.9,38.9,1.05,0.374,602
+10829,"Petefish, Skiles & Co.",Virginia,IL,2. $250M-$1B,502.0,8.1,15.3,80.0,9.5,84.3,0.9,0.374,603
+1908,The Wanda State Bank,Wanda,MN,1. Under $250M,230.0,8.2,22.2,67.7,11.9,22.0,0.58,0.374,604
+3770,The First National Bank of Brownstown,Brownstown,IL,1. Under $250M,57.0,12.5,49.0,40.9,10.7,7.5,1.12,0.374,605
+12098,The First State Bank of Dongola,Dongola,IL,1. Under $250M,35.0,20.9,23.9,54.3,9.5,14.4,0.65,0.374,605
+18564,First National Bank of Brookfield,Brookfield,IL,2. $250M-$1B,420.0,4.3,0.6,116.3,13.3,28.9,0.95,0.373,607
+12514,Ixonia Bank,Ixonia,WI,3. $1B-$10B,1076.0,11.9,7.3,119.4,8.8,32.9,3.31,0.373,608
+3777,The First National Bank of Carmi,Carmi,IL,2. $250M-$1B,622.0,12.9,13.6,77.5,12.0,-10.0,1.21,0.372,609
+11706,1st Community Bank,Sherrard,IL,1. Under $250M,65.0,24.0,2.9,79.3,10.0,-6.9,1.0,0.371,610
+3600,The First National Bank of Assumption,Assumption,IL,1. Under $250M,25.0,38.1,25.2,29.0,9.5,-4.2,1.15,0.371,611
+29677,Nashville Savings Bank,Nashville,IL,1. Under $250M,108.0,4.1,25.6,72.9,12.7,22.3,1.24,0.371,612
+28445,First Federal Savings Bank of Champaign Urbana,Champaign,IL,1. Under $250M,193.0,12.6,23.4,70.9,13.8,-21.4,3.4,0.37,613
+34334,American Metro Bank,Chicago,IL,1. Under $250M,119.0,17.1,0.0,108.3,13.7,28.3,0.03,0.37,614
+8824,Eagle Bank,Glenwood,MN,1. Under $250M,227.0,10.4,27.9,68.8,14.1,-4.0,1.65,0.369,615
+21721,Heritage Bank of Schaumburg,Schaumburg,IL,1. Under $250M,150.0,13.9,26.6,62.3,15.2,-12.3,1.18,0.368,616
+34644,Key Community Bank,Inver Grove Heights,MN,1. Under $250M,121.0,8.5,2.9,95.8,10.7,26.7,0.79,0.367,617
+22242,Union Bank and Trust Company,Minneapolis,MN,2. $250M-$1B,253.0,18.8,33.5,49.2,8.3,14.4,1.59,0.366,618
+22282,First Nations Bank,Chicago,IL,2. $250M-$1B,537.0,17.4,4.3,93.5,14.0,2.6,0.57,0.366,619
+23986,MINNESOTA LAKES BANK,Delano,MN,1. Under $250M,130.0,15.9,21.2,65.6,11.7,-18.6,1.89,0.365,620
+27683,North Shore Trust and Savings,Waukegan,IL,2. $250M-$1B,270.0,17.9,27.6,63.5,23.1,-30.2,1.22,0.365,621
+14445,Farmers and Merchants Union Bank,Columbus,WI,2. $250M-$1B,872.0,6.0,15.0,84.5,11.7,91.7,0.73,0.362,622
+9273,Villa Grove State Bank,Villa Grove,IL,1. Under $250M,86.0,16.6,15.3,73.3,12.5,-4.0,0.85,0.362,623
+9265,Rushville State Bank,Rushville,IL,1. Under $250M,135.0,16.9,38.4,47.1,10.4,4.1,1.26,0.361,624
+5252,First Security Bank - Sleepy Eye,Sleepy Eye,MN,1. Under $250M,183.0,49.1,26.0,25.4,15.5,-41.3,0.78,0.36,625
+903,Amalgamated Bank of Chicago,Chicago,IL,3. $1B-$10B,1329.0,26.7,6.2,73.7,10.6,-25.0,1.13,0.359,626
+15913,First Community Bank and Trust,Beecher,IL,1. Under $250M,202.0,14.0,32.5,54.3,12.8,-5.9,1.84,0.358,627
+9529,State Bank of Newburg,Newburg,WI,2. $250M-$1B,328.0,3.2,5.6,108.2,17.2,36.7,1.13,0.357,628
+18171,Bank of O'Fallon,O'Fallon,IL,2. $250M-$1B,378.0,17.4,5.6,86.1,13.8,-6.8,0.91,0.356,629
+19796,Midland Community Bank,Kincaid,IL,1. Under $250M,69.0,13.6,24.3,64.9,17.5,-42.8,1.8,0.355,630
+16450,Busey Bank,Champaign,IL,4. $10B+,18147.0,3.7,16.4,86.0,13.7,39.7,1.29,0.353,631
+16900,Princeville State Bank,Princeville,IL,1. Under $250M,124.0,7.2,28.5,67.4,13.1,6.0,2.01,0.352,632
+1906,Triumph State Bank,Trimont,MN,1. Under $250M,93.0,11.9,9.4,78.8,13.0,-9.9,1.25,0.352,633
+16982,Bank of Pontiac,Pontiac,IL,3. $1B-$10B,1179.0,9.3,13.8,82.9,11.8,18.9,0.79,0.35,634
+10840,Campus State Bank,Campus,IL,1. Under $250M,26.0,11.2,22.7,64.1,12.0,-5.0,2.28,0.348,635
+57644,Gateway Bank,Mendota Heights,MN,2. $250M-$1B,320.0,16.7,5.9,82.8,14.5,-2.8,0.68,0.348,636
+2482,Nekoosa Port Edwards State Bank,Nekoosa,WI,2. $250M-$1B,287.0,20.7,13.3,73.7,14.4,6.0,0.25,0.347,637
+10187,The Northern State Bank of Gonvick,Gonvick,MN,1. Under $250M,51.0,17.8,44.3,44.4,16.0,-9.5,1.75,0.346,638
+29384,Peru Federal Savings Bank,Peru,IL,1. Under $250M,208.0,11.0,30.7,64.5,15.7,7.3,0.93,0.344,639
+57038,Nicolet National Bank,Green Bay,WI,4. $10B+,15391.0,3.0,13.1,86.0,15.0,74.1,1.07,0.343,640
+6198,Highland State Bank,Highland,WI,1. Under $250M,45.0,24.8,32.1,44.4,12.2,0.5,0.96,0.342,641
+19230,Community National Bank in Monmouth,Monmouth,IL,1. Under $250M,55.0,13.0,23.6,69.9,12.6,-1.5,1.64,0.342,642
+14907,The International Bank of Amherst,Amherst,WI,1. Under $250M,104.0,18.0,27.5,59.7,14.0,2.1,0.83,0.34,643
+34038,Time Bank,Park Ridge,IL,2. $250M-$1B,713.0,11.5,11.8,84.1,13.6,54.4,0.27,0.339,644
+30943,Mid-Central National Bank,Wadena,MN,1. Under $250M,117.0,14.0,4.2,93.2,18.2,-18.0,1.93,0.339,645
+11235,Bonduel State Bank,Bonduel,WI,1. Under $250M,132.0,9.3,19.5,78.5,13.4,28.0,0.74,0.338,646
+15286,Northern State Bank of Thief River Falls,Thief River Falls,MN,2. $250M-$1B,550.0,37.6,25.8,38.7,8.9,17.1,0.93,0.337,647
+5304,"Bank First, N.A.",Manitowoc,WI,3. $1B-$10B,5944.0,4.4,10.2,88.9,13.6,59.6,0.96,0.336,648
+29426,"Worthington Federal Savings Bank, FSB",Worthington,MN,1. Under $250M,135.0,9.4,9.9,77.9,14.7,28.1,0.24,0.333,649
+13582,State Bank of Nauvoo,Nauvoo,IL,1. Under $250M,38.0,44.7,0.7,53.9,8.5,0.5,0.74,0.332,650
+32082,"VIKING BANK, NATIONAL ASSOCIATION",Alexandria,MN,2. $250M-$1B,330.0,9.9,4.7,90.6,11.7,29.5,0.71,0.332,651
+11417,Welcome State Bank,Welcome,MN,1. Under $250M,44.0,20.2,10.1,79.0,12.9,1.0,0.76,0.332,652
+10969,Randall State Bank,Randall,MN,1. Under $250M,76.0,5.5,3.0,96.6,17.0,16.3,1.07,0.331,653
+10163,Security State Bank of Marine,Marine On St. Croix,MN,1. Under $250M,233.0,12.2,10.8,85.9,10.8,10.1,1.32,0.33,654
+11699,Goodfield State Bank,Goodfield,IL,2. $250M-$1B,286.0,11.4,8.0,88.5,10.2,44.7,0.95,0.33,655
+12549,Bank of Calhoun County,Hardin,IL,1. Under $250M,100.0,26.8,15.3,58.4,9.4,5.2,1.01,0.328,656
+58264,Signature Bank,Rosemont,IL,3. $1B-$10B,2069.0,16.2,17.1,72.6,10.4,21.9,0.79,0.328,657
+22971,First Secure State Bank,Wonder Lake,IL,2. $250M-$1B,306.0,13.1,15.9,79.7,12.4,1.4,1.58,0.327,658
+3747,"First Neighbor Bank, National Association",Toledo,IL,2. $250M-$1B,736.0,10.9,11.6,86.4,10.7,28.0,1.07,0.326,659
+3674,Grand Ridge National Bank,Wheaton,IL,2. $250M-$1B,443.0,23.1,0.0,88.0,13.7,40.6,-0.22,0.326,660
+16332,First State Bank and Trust,Monticello,IL,2. $250M-$1B,510.0,21.4,36.8,42.7,8.5,38.8,1.58,0.326,660
+13652,Pine Country Bank,Little Falls,MN,2. $250M-$1B,380.0,5.1,26.1,72.3,11.5,46.2,4.37,0.326,662
+5335,WOODTRUST BANK,Wisconsin Rapids,WI,2. $250M-$1B,735.0,26.1,21.2,62.4,9.4,10.0,1.36,0.326,663
+35518,The Federal Savings Bank,Chicago,IL,3. $1B-$10B,1081.0,4.3,0.3,129.9,15.3,26.8,1.73,0.326,664
+8843,American Heritage National Bank,Long Prairie,MN,2. $250M-$1B,605.0,12.7,10.7,83.3,12.6,5.9,1.02,0.323,665
+1903,St. Clair State Bank (Incorporated),Saint Clair,MN,1. Under $250M,134.0,15.2,1.8,83.0,11.1,15.7,0.6,0.321,666
+3664,"INB, National Association",Springfield,IL,3. $1B-$10B,2684.0,21.4,3.8,80.1,9.1,48.8,0.7,0.316,667
+16561,State Bank of Easton,Easton,MN,1. Under $250M,28.0,15.2,11.9,83.0,13.8,10.6,0.78,0.314,668
+11681,Anchor State Bank,Anchor,IL,1. Under $250M,73.0,24.6,17.8,48.3,11.9,101.2,-1.34,0.313,669
+30585,Mayville Savings Bank,Mayville,WI,1. Under $250M,84.0,8.4,19.1,63.6,13.0,4.8,1.27,0.312,670
+14853,The First National Bank at St. James,Saint James,MN,1. Under $250M,38.0,26.9,4.9,65.9,8.4,-0.6,1.9,0.312,671
+5123,Deerwood Bank,Waite Park,MN,3. $1B-$10B,1518.0,21.0,12.3,68.7,8.9,42.2,0.75,0.312,672
+23546,Municipal Trust and Savings Bank,Bourbonnais,IL,2. $250M-$1B,382.0,14.9,15.7,84.3,15.3,1.5,1.73,0.308,673
+3688,The First National Bank of Lacon,Lacon,IL,1. Under $250M,104.0,19.6,15.2,71.1,10.5,13.1,0.93,0.307,674
+1933,Citizens State Bank Norwood Young America,Norwood Young America,MN,1. Under $250M,141.0,21.0,23.9,55.4,9.9,16.3,1.18,0.307,675
+10191,PrinsBank,Prinsburg,MN,2. $250M-$1B,308.0,27.2,12.0,68.0,12.2,56.0,-0.37,0.307,676
+30220,Chester National Bank,Chester,IL,1. Under $250M,126.0,25.5,0.1,52.1,5.9,93.0,0.46,0.301,677
+11319,Longview Community Bank,Mount Pulaski,IL,2. $250M-$1B,317.0,5.9,13.9,84.4,11.9,342.0,1.53,0.296,678
+16571,BMO Bank National Association,Chicago,IL,4. $10B+,254973.0,10.0,25.4,71.8,14.3,36.7,1.02,0.294,679
+8487,Central State Bank,Clayton,IL,1. Under $250M,175.0,23.8,10.2,78.9,17.9,-3.8,1.11,0.291,680
+21635,The Bank of Bourbonnais,Bourbonnais,IL,1. Under $250M,82.0,36.2,0.6,70.9,11.9,-19.5,1.3,0.289,681
+8218,First State Bank of Swanville,Swanville,MN,1. Under $250M,24.0,26.4,10.1,77.2,18.1,-19.9,2.28,0.288,682
+5269,First National Bank North,Walker,MN,2. $250M-$1B,864.0,17.5,6.7,84.1,11.9,5.1,1.36,0.281,683
+9526,The Pineries Bank,Stevens Point,WI,1. Under $250M,149.0,24.0,3.8,76.2,11.5,3.2,0.95,0.28,684
+14400,First National Bank in Tigerton,Tigerton,WI,1. Under $250M,29.0,34.1,17.2,51.9,13.3,-9.8,1.76,0.279,685
+33306,CIBC Bank USA,Chicago,IL,4. $10B+,66504.0,14.1,14.8,83.2,17.4,25.6,0.93,0.27,686
+10185,Elysian Bank,Elysian,MN,1. Under $250M,76.0,14.7,4.3,86.9,12.2,12.8,1.29,0.268,687
+11719,Liberty Bank,Liberty,IL,1. Under $250M,194.0,9.9,24.1,70.5,12.7,47.9,1.64,0.263,688
+10982,Security State Bank of Oklee,Oklee,MN,1. Under $250M,49.0,22.0,35.3,49.8,15.6,15.0,1.16,0.261,689
+10464,Federated Bank,Onarga,IL,1. Under $250M,140.0,11.9,13.7,74.8,14.0,9.8,1.42,0.259,690
+9747,Vergas State Bank,Vergas,MN,1. Under $250M,61.0,15.9,19.4,67.3,14.7,5.0,2.18,0.252,691
+10878,Waterman Bank,Waterman,IL,1. Under $250M,174.0,16.7,6.1,86.5,14.8,53.9,0.69,0.251,692
+58216,BMO Harris Central National Association,Roselle,IL,1. Under $250M,8.0,97.8,0.0,0.0,87.5,0.0,0.0,0.249,693
+28790,Superior Savings Bank,Superior,WI,1. Under $250M,99.0,14.8,0.0,100.1,17.0,16.2,1.34,0.248,694
+5175,Global Innovations Bank,Kiester,MN,1. Under $250M,120.0,31.1,0.2,72.1,8.1,121.3,1.1,0.248,695
+9752,Marshall County State Bank,Newfolden,MN,1. Under $250M,45.0,25.5,42.3,37.2,15.4,12.9,1.66,0.244,696
+10460,Town & Country Bank Midwest,Quincy,IL,2. $250M-$1B,279.0,14.7,9.1,86.5,14.9,16.9,1.84,0.237,697
+18641,First Bank and Trust Company of Illinois,Palatine,IL,1. Under $250M,229.0,40.5,1.4,67.2,16.2,-5.8,1.08,0.231,698
+18568,Community Bank of Easton,Easton,IL,1. Under $250M,43.0,50.7,1.4,54.5,19.5,1.9,0.56,0.225,699
+27102,FDIC cert 27102,,WI,1. Under $250M,80.0,35.6,13.3,,85.7,,3.01,0.223,700
+5196,The First National Bank of McIntosh,Mcintosh,MN,1. Under $250M,47.0,23.7,43.0,40.7,20.1,34.0,1.38,0.216,701
+55130,"Servbank, National Association",Oswego,IL,3. $1B-$10B,1701.0,22.1,9.4,86.8,13.0,269.5,1.6,0.202,702
+59195,FWBank,Chicago,IL,1. Under $250M,207.0,14.9,16.9,76.0,12.8,148.3,4.95,0.2,703
+3713,Grundy Bank,Morris,IL,2. $250M-$1B,505.0,37.5,11.1,54.8,10.6,20.2,1.87,0.19,704
+35063,FDIC cert 35063,,IL,1. Under $250M,139.0,87.6,4.8,,98.4,,2.73,0.185,705
+12086,Sainte Marie State Bank,Sainte Marie,IL,1. Under $250M,23.0,43.4,12.6,46.5,15.5,47.5,1.52,0.104,706
