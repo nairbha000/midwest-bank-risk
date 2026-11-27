@@ -7,6 +7,8 @@ I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 
 ![Deposit shocks](charts/deposit_shocks.png)
 ![Net interest margin by size](charts/nim_by_size.png)
 
+**Tableau dashboard:** `tableau/Midwest_Bank_Risk.twbx` shows the 15 most exposed banks and state trends in deposits and margins.
+
 ## What I found
 
 1. **The SVB quarter was the worst for deposit runs.** In 2023 Q1, 20 banks lost 10% or more of their deposits in a single quarter, more than in any other quarter from 2021 to 2026 (`08_deposit_shocks.sql`).
@@ -36,6 +38,9 @@ I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 
 pip install -r requirements.txt
 python run_analysis.py      # runs every query, writes outputs/
 python make_charts.py       # builds the charts in charts/
+
+# optional: rebuild the Tableau workbook (needs pip install tableauhyperapi)
+python tableau/make_twb.py
 python -m pytest -q         # 7 data checks, also run by GitHub Actions on every push
 ```
 

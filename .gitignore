@@ -1,3 +1,4 @@
 bank_risk.duckdb
 __pycache__/
 .pytest_cache/
+*.log
