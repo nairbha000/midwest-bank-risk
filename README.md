@@ -4,7 +4,7 @@ Which Wisconsin, Minnesota and Illinois banks came out of the 2022–23 rate sho
 
 I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 17,201 bank-quarters) into DuckDB, answered the question with ten SQL queries, and built a Tableau Public dashboard on top of the results.
 
-**Dashboard:** _link coming once published on Tableau Public_
+**Dashboard:** Tableau workbook in `tableau/Midwest_Bank_Risk.twbx` (opens in Tableau Public Desktop).
 
 ## What I found
 
