@@ -2,9 +2,10 @@
 
 Which Wisconsin, Minnesota and Illinois banks came out of the 2022–23 rate shock most exposed, and what happened to the region's banks along the way?
 
-I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 17,201 bank-quarters) into DuckDB, answered the question with ten SQL queries, and built a Tableau Public dashboard on top of the results.
+I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 17,201 bank-quarters) into DuckDB and answered the question with ten SQL queries.
 
-**Dashboard:** Tableau workbook in `tableau/Midwest_Bank_Risk.twbx` (opens in Tableau Public Desktop).
+![Deposit shocks](charts/deposit_shocks.png)
+![Net interest margin by size](charts/nim_by_size.png)
 
 ## What I found
 
@@ -33,7 +34,8 @@ I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 
 
 ```bash
 pip install -r requirements.txt
-python run_analysis.py      # runs every query, writes outputs/ and tableau/
+python run_analysis.py      # runs every query, writes outputs/
+python make_charts.py       # builds the charts in charts/
 python -m pytest -q         # 7 data checks, also run by GitHub Actions on every push
 ```
 

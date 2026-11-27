@@ -1,7 +1,7 @@
 """Load FDIC call-report data into DuckDB, run every SQL file in sql/, and save results.
 
 Usage: python run_analysis.py
-Outputs: outputs/*.csv (query results), tableau/*.csv (dashboard extracts), bank_risk.duckdb
+Outputs: outputs/*.csv (query results), bank_risk.duckdb
 """
 from pathlib import Path
 import duckdb
@@ -9,7 +9,6 @@ import duckdb
 ROOT = Path(__file__).parent
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "outputs"
-TAB = ROOT / "tableau"
 
 
 def connect(db_path=ROOT / "bank_risk.duckdb"):
@@ -36,7 +35,6 @@ def sql(name):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    TAB.mkdir(exist_ok=True)
     con = connect()
     results = {}
 
@@ -53,10 +51,6 @@ def main():
     for name, df in results.items():
         df.to_csv(OUT / f"{name}.csv", index=False)
 
-    # Tableau extracts: one tidy panel, one latest-quarter scorecard, one state trend table
-    con.sql("SELECT * FROM panel ORDER BY state, name, qtr").df().to_csv(TAB / "bank_quarter_panel.csv", index=False)
-    results["09_risk_score"].to_csv(TAB / "bank_risk_scorecard.csv", index=False)
-    results["03_state_trends"].to_csv(TAB / "state_trends.csv", index=False)
     con.close()
     return results
 
