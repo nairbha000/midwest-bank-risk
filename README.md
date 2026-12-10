@@ -1,5 +1,7 @@
 # Midwest Bank Risk: SQL Analysis of FDIC Call Report Data
 
+[![tests](https://github.com/nairbha000/midwest-bank-risk/actions/workflows/tests.yml/badge.svg)](https://github.com/nairbha000/midwest-bank-risk/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.11-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 Which Wisconsin, Minnesota and Illinois banks came out of the 2022–23 rate shock most exposed, and what happened to the region's banks along the way?
 
 I loaded five years of FDIC quarterly call report data (858 banks, 22 quarters, 17,201 bank-quarters) into DuckDB and answered the question with ten SQL queries.
